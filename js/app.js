@@ -520,12 +520,114 @@ function climbingDisplayName(c) {
 
 function layoutMapPanels() {
     const rtl = !isEn();
-    [mountainPanel, shelterPanel, climbingPanel, waterPanel].forEach(function (panel) {
+    function sideRight(panel) {
         if (!panel) return;
         panel.style.direction = rtl ? 'rtl' : 'ltr';
         panel.style.right = rtl ? '10px' : 'auto';
         panel.style.left = rtl ? 'auto' : '10px';
-    });
+    }
+    function sideLeft(panel) {
+        if (!panel) return;
+        panel.style.direction = rtl ? 'rtl' : 'ltr';
+        panel.style.left = rtl ? '10px' : 'auto';
+        panel.style.right = rtl ? 'auto' : '10px';
+    }
+    sideRight(mountainPanel);
+    sideRight(shelterPanel);
+    sideLeft(climbingPanel);
+    sideLeft(waterPanel);
+}
+
+function clearMountainMarkers() {
+    allMountainMarkers.forEach(function (m) { map.removeLayer(m); });
+    allMountainMarkers = [];
+}
+function clearShelterMarkers() {
+    allShelterMarkers.forEach(function (m) { map.removeLayer(m); });
+    allShelterMarkers = [];
+}
+function clearClimbingMarkers() {
+    allClimbingMarkers.forEach(function (m) { map.removeLayer(m); });
+    allClimbingMarkers = [];
+}
+function clearWaterMarkers() {
+    allWaterMarkers.forEach(function (m) { map.removeLayer(m); });
+    allWaterMarkers = [];
+}
+
+function isMountainFilterActive() {
+    var search = document.getElementById('mountain-search');
+    if (!search) return false;
+    return search.value.trim() !== '' ||
+        document.getElementById('mountain-filter').value !== 'all' ||
+        document.getElementById('mountain-height-filter').value !== 'all';
+}
+function isShelterFilterActive() {
+    var search = document.getElementById('shelter-search');
+    if (!search) return false;
+    return search.value.trim() !== '' ||
+        document.getElementById('shelter-filter').value !== 'all';
+}
+function isClimbingFilterActive() {
+    var search = document.getElementById('climbing-search');
+    if (!search) return false;
+    return search.value.trim() !== '' ||
+        document.getElementById('climbing-filter').value !== 'all';
+}
+function isWaterFilterActive() {
+    var search = document.getElementById('water-search');
+    if (!search) return false;
+    return search.value.trim() !== '' ||
+        document.getElementById('water-filter').value !== 'all' ||
+        document.getElementById('water-type-filter').value !== 'all';
+}
+
+function syncMapLayerVisibility() {
+    var mActive = isMountainFilterActive();
+    var sActive = isShelterFilterActive();
+    var cActive = isClimbingFilterActive();
+    var wActive = isWaterFilterActive();
+    var anyActive = mActive || sActive || cActive || wActive;
+
+    if (!anyActive) {
+        if (mapMountainFilter) mapMountainFilter(true);
+        if (mapShelterFilter) mapShelterFilter(true);
+        if (mapClimbingFilter) mapClimbingFilter(true);
+        if (mapWaterFilter) mapWaterFilter(true);
+        return;
+    }
+
+    if (mActive) {
+        if (mapMountainFilter) mapMountainFilter(true);
+    } else {
+        clearMountainMarkers();
+        var mc = document.getElementById('mountain-count');
+        if (mc) mc.textContent = '';
+    }
+
+    if (sActive) {
+        if (mapShelterFilter) mapShelterFilter(true);
+    } else {
+        clearShelterMarkers();
+        var sc = document.getElementById('shelter-count');
+        if (sc) sc.textContent = '';
+    }
+
+    if (cActive) {
+        if (mapClimbingFilter) mapClimbingFilter(true);
+    } else {
+        clearClimbingMarkers();
+        var cc = document.getElementById('climbing-count');
+        if (cc) cc.textContent = '';
+    }
+
+    if (wActive) {
+        if (mapWaterFilter) mapWaterFilter(true);
+    } else {
+        clearWaterMarkers();
+        var wc = document.getElementById('water-count');
+        if (wc) wc.textContent = '';
+    }
 }
 
 function buildMountainPanelHtml() {
@@ -562,6 +664,9 @@ let allMountainMarkers = [];
 let mountainData = [];
 let mapMountainRender = null;
 let mapMountainFilter = null;
+let allShelterMarkers = [];
+let shelterData = [];
+let mapShelterFilter = null;
 
 Promise.all([
     fetch('js/mountains.json').then(r => r.json()),
@@ -624,7 +729,7 @@ Promise.all([
 
         mapMountainRender = renderMountains;
 
-        function applyMountainFilter() {
+        function applyMountainFilter(skipSync) {
             const search   = document.getElementById('mountain-search').value.trim().toLowerCase();
             const province = document.getElementById('mountain-filter').value;
             const height   = document.getElementById('mountain-height-filter').value;
@@ -640,15 +745,16 @@ Promise.all([
                 return matchName && matchProv && matchHeight;
             });
             renderMountains(filtered);
+            if (!skipSync) syncMapLayerVisibility();
         }
 
         mapMountainFilter = applyMountainFilter;
 
         renderMountains(mountains);
 
-        document.getElementById('mountain-search').addEventListener('input', applyMountainFilter);
-        document.getElementById('mountain-filter').addEventListener('change', applyMountainFilter);
-        document.getElementById('mountain-height-filter').addEventListener('change', applyMountainFilter);
+        document.getElementById('mountain-search').addEventListener('input', function () { applyMountainFilter(); });
+        document.getElementById('mountain-filter').addEventListener('change', function () { applyMountainFilter(); });
+        document.getElementById('mountain-height-filter').addEventListener('change', function () { applyMountainFilter(); });
     })
     .catch(err => {
         console.error('❌ خطا در بارگذاری mountains.json:', err);
@@ -707,9 +813,6 @@ shelterPanel.innerHTML = buildShelterPanelHtml();
 document.getElementById('map').appendChild(shelterPanel);
 layoutMapPanels();
 
-let allShelterMarkers = [];
-let shelterData = [];
-
 // مسیر صحیح: فایل shelters.json داخل پوشه js باشد
 fetch('js/shelters.json')
     .then(r => r.json())
@@ -745,9 +848,7 @@ fetch('js/shelters.json')
                 tr('map.shelterCount', '{n} پناهگاه نمایش داده می‌شود').replace('{n}', locNum(list.length));
         }
 
-        renderShelters(shelters);
-
-        function applyShelterFilter() {
+        function applyShelterFilter(skipSync) {
             const search = document.getElementById('shelter-search').value.trim();
             const province = document.getElementById('shelter-filter').value;
             const filtered = shelterData.filter(s =>
@@ -755,10 +856,15 @@ fetch('js/shelters.json')
                 (province === 'all' || s.province === province)
             );
             renderShelters(filtered);
+            if (!skipSync) syncMapLayerVisibility();
         }
 
-        document.getElementById('shelter-search').addEventListener('input', applyShelterFilter);
-        document.getElementById('shelter-filter').addEventListener('change', applyShelterFilter);
+        mapShelterFilter = applyShelterFilter;
+
+        renderShelters(shelters);
+
+        document.getElementById('shelter-search').addEventListener('input', function () { applyShelterFilter(); });
+        document.getElementById('shelter-filter').addEventListener('change', function () { applyShelterFilter(); });
 
         console.log(`✅ ${shelters.length} پناهگاه بارگذاری شد`);
     })
@@ -861,7 +967,7 @@ fetch('data/climbing-spots.json')
 
         mapClimbingRender = renderClimbing;
 
-        function applyClimbingFilter() {
+        function applyClimbingFilter(skipSync) {
             const search = document.getElementById('climbing-search').value.trim().toLowerCase();
             const province = document.getElementById('climbing-filter').value;
             const filtered = climbingData.filter(c => {
@@ -871,14 +977,15 @@ fetch('data/climbing-spots.json')
                 return matchName && matchProv;
             });
             renderClimbing(filtered);
+            if (!skipSync) syncMapLayerVisibility();
         }
 
         mapClimbingFilter = applyClimbingFilter;
 
         renderClimbing(climbingData);
 
-        document.getElementById('climbing-search').addEventListener('input', applyClimbingFilter);
-        document.getElementById('climbing-filter').addEventListener('change', applyClimbingFilter);
+        document.getElementById('climbing-search').addEventListener('input', function () { applyClimbingFilter(); });
+        document.getElementById('climbing-filter').addEventListener('change', function () { applyClimbingFilter(); });
 
         console.log(`✅ ${climbingData.length} دیواره بارگذاری شد`);
     })
@@ -1005,7 +1112,7 @@ fetch('data/water-features.json')
 
         mapWaterRender = renderWater;
 
-        function applyWaterFilter() {
+        function applyWaterFilter(skipSync) {
             const search = document.getElementById('water-search').value.trim().toLowerCase();
             const province = document.getElementById('water-filter').value;
             const type = document.getElementById('water-type-filter').value;
@@ -1017,14 +1124,15 @@ fetch('data/water-features.json')
                 return matchName && matchProv && matchType;
             });
             renderWater(filtered);
+            if (!skipSync) syncMapLayerVisibility();
         }
 
         mapWaterFilter = applyWaterFilter;
         renderWater(waterData);
 
-        document.getElementById('water-search').addEventListener('input', applyWaterFilter);
-        document.getElementById('water-filter').addEventListener('change', applyWaterFilter);
-        document.getElementById('water-type-filter').addEventListener('change', applyWaterFilter);
+        document.getElementById('water-search').addEventListener('input', function () { applyWaterFilter(); });
+        document.getElementById('water-filter').addEventListener('change', function () { applyWaterFilter(); });
+        document.getElementById('water-type-filter').addEventListener('change', function () { applyWaterFilter(); });
 
         console.log(`✅ ${waterData.length} آبشار/رودخانه بارگذاری شد`);
     })
@@ -1067,13 +1175,13 @@ window.refreshMapPanels = function () {
         });
         document.getElementById('mountain-search').value = mVal;
         document.getElementById('mountain-height-filter').value = mHeight;
-        document.getElementById('mountain-search').addEventListener('input', mapMountainFilter);
-        document.getElementById('mountain-filter').addEventListener('change', mapMountainFilter);
-        document.getElementById('mountain-height-filter').addEventListener('change', mapMountainFilter);
-        mapMountainFilter();
+        document.getElementById('mountain-search').addEventListener('input', function () { mapMountainFilter(); });
+        document.getElementById('mountain-filter').addEventListener('change', function () { mapMountainFilter(); });
+        document.getElementById('mountain-height-filter').addEventListener('change', function () { mapMountainFilter(); });
+        mapMountainFilter(true);
     }
 
-    if (shelterData.length) {
+    if (shelterData.length && mapShelterFilter) {
         const select = document.getElementById('shelter-filter');
         [...new Set(shelterData.map(s => s.province))].sort().forEach(p => {
             const opt = document.createElement('option');
@@ -1082,35 +1190,12 @@ window.refreshMapPanels = function () {
             select.appendChild(opt);
         });
         document.getElementById('shelter-search').value = sVal;
-        document.getElementById('shelter-search').addEventListener('input', function () {
-            const search = document.getElementById('shelter-search').value.trim();
-            const province = document.getElementById('shelter-filter').value;
-            const filtered = shelterData.filter(s =>
-                (!search || s.name.includes(search)) &&
-                (province === 'all' || s.province === province)
-            );
-            allShelterMarkers.forEach(m => map.removeLayer(m));
-            allShelterMarkers = [];
-            const dir = isEn() ? 'ltr' : 'rtl';
-            filtered.forEach(s => {
-                const typeLabel = window.ContentEn ? ContentEn.shelterTypeLabel(s.type) : s.type;
-                allShelterMarkers.push(L.marker([s.lat, s.lng], { icon: shelterIcon }).addTo(map).bindPopup(`
-                    <div style="text-align:center;font-family:'Vazirmatn',Tahoma;direction:${dir};min-width:140px;padding:4px;">
-                        <b style="font-size:14px;color:#d97706;">🏕️ ${s.name}</b><br>
-                        <span style="color:#555;font-size:12px;">${tr('map.type', 'نوع')}: <b>${typeLabel}</b></span><br>
-                        <span style="color:#888;font-size:11px;">📍 ${s.province}</span>
-                    </div>`));
-            });
-            document.getElementById('shelter-count').textContent =
-                tr('map.shelterCount', '{n} پناهگاه نمایش داده می‌شود').replace('{n}', locNum(filtered.length));
-        });
-        document.getElementById('shelter-filter').addEventListener('change', function () {
-            document.getElementById('shelter-search').dispatchEvent(new Event('input'));
-        });
-        document.getElementById('shelter-search').dispatchEvent(new Event('input'));
+        document.getElementById('shelter-search').addEventListener('input', function () { mapShelterFilter(); });
+        document.getElementById('shelter-filter').addEventListener('change', function () { mapShelterFilter(); });
+        mapShelterFilter(true);
     }
 
-    if (climbingData.length) {
+    if (climbingData.length && mapClimbingFilter) {
         const select = document.getElementById('climbing-filter');
         [...new Set(climbingData.map(c => c.province))].sort().forEach(p => {
             const opt = document.createElement('option');
@@ -1119,12 +1204,12 @@ window.refreshMapPanels = function () {
             select.appendChild(opt);
         });
         document.getElementById('climbing-search').value = cVal;
-        document.getElementById('climbing-search').addEventListener('input', mapClimbingFilter);
-        document.getElementById('climbing-filter').addEventListener('change', mapClimbingFilter);
-        mapClimbingFilter();
+        document.getElementById('climbing-search').addEventListener('input', function () { mapClimbingFilter(); });
+        document.getElementById('climbing-filter').addEventListener('change', function () { mapClimbingFilter(); });
+        mapClimbingFilter(true);
     }
 
-    if (waterData.length && waterPanel) {
+    if (waterData.length && waterPanel && mapWaterFilter) {
         const select = document.getElementById('water-filter');
         const typeSelect = document.getElementById('water-type-filter');
         [...new Set(waterData.map(w => w.province))].sort().forEach(p => {
@@ -1135,11 +1220,13 @@ window.refreshMapPanels = function () {
         });
         if (typeSelect) typeSelect.value = wType;
         document.getElementById('water-search').value = wVal;
-        document.getElementById('water-search').addEventListener('input', mapWaterFilter);
-        document.getElementById('water-filter').addEventListener('change', mapWaterFilter);
-        document.getElementById('water-type-filter').addEventListener('change', mapWaterFilter);
-        mapWaterFilter();
+        document.getElementById('water-search').addEventListener('input', function () { mapWaterFilter(); });
+        document.getElementById('water-filter').addEventListener('change', function () { mapWaterFilter(); });
+        document.getElementById('water-type-filter').addEventListener('change', function () { mapWaterFilter(); });
+        mapWaterFilter(true);
     }
+
+    syncMapLayerVisibility();
 };
 
 } // end map block

@@ -59,6 +59,7 @@
             if (t === 'صفحه اصلی' && !a.hasAttribute('data-i18n')) a.setAttribute('data-i18n', 'nav.home');
             if (t === 'پناهگاه‌ها' && !a.hasAttribute('data-i18n')) a.setAttribute('data-i18n', 'nav.shelters');
             if (t === 'صخره‌نوردی' && !a.hasAttribute('data-i18n')) a.setAttribute('data-i18n', 'nav.climbing');
+            if (t === 'آبشار و رودخانه' && !a.hasAttribute('data-i18n')) a.setAttribute('data-i18n', 'nav.water');
             if (t === 'دستیار' && !a.hasAttribute('data-i18n')) a.setAttribute('data-i18n', 'nav.assistant');
             if (t === 'وبلاگ' && !a.hasAttribute('data-i18n')) a.setAttribute('data-i18n', 'nav.blog');
             if (t === 'راهنمای صعود' && !a.hasAttribute('data-i18n')) a.setAttribute('data-i18n', 'nav.ascentGuides');
@@ -139,8 +140,8 @@
         var info = PAGES_EN[pageFile()];
         if (!info) return;
 
-        var hero = document.querySelector('.hero-map-content .hero-title:not([data-i18n]), .region-banner h1, .ph-hero-inner h1:not([data-i18n]), .blog-hero h1:not([data-i18n])');
-        var sub = document.querySelector('.hero-map-content .hero-subtitle:not([data-i18n]), .region-banner p, .ph-hero-inner p:not([data-i18n]), .blog-hero p:not([data-i18n])');
+        var hero = document.querySelector('.hero-map-content .hero-title:not([data-i18n]), .region-banner h1, .ph-hero-inner h1:not([data-i18n]), .blog-hero h1:not([data-i18n]), .wf-hero h1:not([data-i18n]), .cl-hero h1:not([data-i18n])');
+        var sub = document.querySelector('.hero-map-content .hero-subtitle:not([data-i18n]), .region-banner p, .ph-hero-inner p:not([data-i18n]), .blog-hero p:not([data-i18n]), .wf-hero p:not([data-i18n]), .cl-hero p:not([data-i18n])');
 
         [hero, sub].forEach(captureFa);
 

@@ -208,6 +208,7 @@
     }
 
     function load() {
+        if (allFeatures.length) return;
         fetch('data/water-features.json', { cache: 'no-store' })
             .then(function (r) { return r.json(); })
             .then(function (data) {
@@ -221,6 +222,7 @@
     }
 
     document.addEventListener('DOMContentLoaded', load);
+    document.addEventListener('3tiq:i18nready', load);
     document.addEventListener('3tiq:languagechange', function () {
         if (allFeatures.length) renderAll(allFeatures);
     });
