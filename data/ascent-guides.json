@@ -21,6 +21,26 @@
       "readMinutes": 12
     },
     {
+      "id": "sahand",
+      "slug": "blog/blog-sahand-guide.html",
+      "peakPage": "peaks/sahand.html",
+      "title": "راهنمای صعود سهند — آتشفشان عظیم آذربایجان",
+      "peakName": "سهند",
+      "elevation": 3707,
+      "region": "volcanic",
+      "regionLabel": "آتشفشانی",
+      "province": "آذربایجان شرقی",
+      "difficulty": "intermediate",
+      "difficultyLabel": "متوسط",
+      "days": "۱–۲ روز",
+      "season": "تابستان",
+      "excerpt": "مسیر اصلی، کمپ سهند ۳۰۰۰ متری، دشت‌های ییلاقی و نکات صعود بین تبریز و مراغه.",
+      "image": "images/blog/sahand-guide.jpg",
+      "featured": false,
+      "dateFa": "۹ شهریور ۱۴۰۵",
+      "readMinutes": 9
+    },
+    {
       "id": "shirkooh",
       "slug": "blog/blog-shirkooh-guide.html",
       "peakPage": "peaks/shirkoh.html",

@@ -32,15 +32,15 @@
       "title": "شیرکوه یزد",
       "slug": "blog/blog-shirkooh-guide.html",
       "dateFa": "۲۱ مرداد ۱۴۰۵"
-    }
-  ],
-  "upcoming": [
+    },
     {
       "peak": "sahand",
       "title": "سهند",
-      "dateFa": "۱۳ مرداد ۱۴۰۵",
-      "peakPage": "peaks/sahand.html"
-    },
+      "slug": "blog/blog-sahand-guide.html",
+      "dateFa": "۹ شهریور ۱۴۰۵"
+    }
+  ],
+  "upcoming": [
     {
       "peak": "taftan",
       "title": "تفتان",

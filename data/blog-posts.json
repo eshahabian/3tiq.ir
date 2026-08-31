@@ -1,6 +1,15 @@
 {
   "posts": [
     {
+      "id": "ten-essentials-global",
+      "slug": "blog/blog-ten-essentials-global.html",
+      "title": "ده وسیله ضروری (Ten Essentials) — استاندارد کوهنوردی جهانی",
+      "excerpt": "فهرست Ten Essentials از انجمن‌های کوهنوردی جهان — ناوبری، نور، لباس، آب و کمک‌های اولیه.",
+      "image": "images/blog/ten-essentials-global.png",
+      "cat": "gear",
+      "dateFa": "۹ شهریور ۱۴۰۵"
+    },
+    {
       "id": "leave-no-trace-global",
       "slug": "blog/blog-leave-no-trace-global.html",
       "title": "اصول Leave No Trace — استاندارد جهانی و کاربرد در ایران",
