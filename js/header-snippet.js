@@ -36,6 +36,7 @@
             '</ul></li>' +
             '<li><a href="' + bp + 'panahgah.html"' + cls('shelters') + ' data-i18n="nav.shelters">پناهگاه\u200cها</a></li>' +
             '<li><a href="' + bp + 'sakhre-nvardi.html"' + cls('climbing') + ' data-i18n="nav.climbing">صخره\u200cنوردی</a></li>' +
+            '<li><a href="' + bp + 'abshar-rudkhane.html"' + cls('water') + ' data-i18n="nav.water">آبشار و رودخانه</a></li>' +
             '<li class="has-dropdown">' +
             '<a href="' + bp + 'blog.html"' + cls('blog') + ' data-i18n="nav.blog">وبلاگ</a>' +
             '<ul class="dropdown">' +

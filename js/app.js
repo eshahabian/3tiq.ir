@@ -512,6 +512,7 @@ mountainPanel.style.cssText = `
 
 let climbingPanel = null;
 let shelterPanel = null;
+let waterPanel = null;
 
 function climbingDisplayName(c) {
     return isEn() && c.nameEn ? c.nameEn : c.name;
@@ -519,7 +520,7 @@ function climbingDisplayName(c) {
 
 function layoutMapPanels() {
     const rtl = !isEn();
-    [mountainPanel, shelterPanel, climbingPanel].forEach(function (panel) {
+    [mountainPanel, shelterPanel, climbingPanel, waterPanel].forEach(function (panel) {
         if (!panel) return;
         panel.style.direction = rtl ? 'rtl' : 'ltr';
         panel.style.right = rtl ? '10px' : 'auto';
@@ -887,22 +888,173 @@ fetch('data/climbing-spots.json')
         if (el) el.textContent = tr('map.loadError', 'خطا در بارگذاری داده');
     });
 
+// =============================================
+//  Water Features (Rivers & Waterfalls)
+// =============================================
+const waterIcon = L.divIcon({
+    html: `<div style="
+        background: linear-gradient(135deg, #0d9488, #0284c7);
+        color: white;
+        border-radius: 50% 50% 50% 0;
+        transform: rotate(-45deg);
+        width: 28px; height: 28px;
+        display: flex; align-items: center; justify-content: center;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.4);
+        border: 2px solid white;
+    "><span style="transform:rotate(45deg); font-size:12px;">💧</span></div>`,
+    className: '',
+    iconSize: [28, 28],
+    iconAnchor: [14, 28],
+    popupAnchor: [0, -32]
+});
+
+waterPanel = document.createElement('div');
+waterPanel.className = 'map-search-panel map-search-panel--water';
+waterPanel.style.cssText = `
+    z-index: 900; background: rgba(255,255,255,0.97); border-radius: 12px;
+    padding: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+    width: 220px; max-width: calc(50% - 16px); font-family: 'Vazirmatn', Tahoma, sans-serif;
+`;
+
+function waterDisplayName(w) {
+    return isEn() && w.nameEn ? w.nameEn : w.name;
+}
+
+function waterTypeLabel(type) {
+    if (type === 'waterfall') return tr('water.typeWaterfall', 'آبشار');
+    return tr('water.typeRiver', 'رودخانه');
+}
+
+function buildWaterPanelHtml() {
+    return `
+    <h4 style="margin:0 0 8px; color:#0d9488; font-size:13px;">${tr('map.searchWater', '💧 جستجوی آبشار و رودخانه')}</h4>
+    <input id="water-search" type="text" placeholder="${tr('map.searchWaterPh', 'نام آبشار یا رودخانه...')}" style="
+        width:100%; padding:6px 8px; border:1px solid #ddd;
+        border-radius:8px; font-size:13px; box-sizing:border-box;
+        font-family:inherit; outline:none;
+    ">
+    <select id="water-type-filter" style="
+        width:100%; margin-top:8px; padding:6px 8px;
+        border:1px solid #ddd; border-radius:8px;
+        font-size:13px; font-family:inherit; outline:none;
+    ">
+        <option value="all">${tr('water.all', 'همه')}</option>
+        <option value="waterfall">${tr('water.waterfalls', 'آبشارها')}</option>
+        <option value="river">${tr('water.rivers', 'رودخانه‌ها')}</option>
+    </select>
+    <select id="water-filter" style="
+        width:100%; margin-top:8px; padding:6px 8px;
+        border:1px solid #ddd; border-radius:8px;
+        font-size:13px; font-family:inherit; outline:none;
+    ">
+        <option value="all">${tr('map.allProvinces', 'همه استان‌ها')}</option>
+    </select>
+    <div id="water-count" style="margin-top:8px; font-size:11px; color:#888; text-align:center;"></div>`;
+}
+
+waterPanel.innerHTML = buildWaterPanelHtml();
+document.getElementById('map').appendChild(waterPanel);
+layoutMapPanels();
+
+let allWaterMarkers = [];
+let waterData = [];
+let mapWaterRender = null;
+let mapWaterFilter = null;
+
+fetch('data/water-features.json')
+    .then(r => r.json())
+    .then(features => {
+        waterData = features.filter(w => w.lat && w.lng);
+
+        const provinces = [...new Set(waterData.map(w => w.province))].sort();
+        const select = document.getElementById('water-filter');
+        provinces.forEach(p => {
+            const opt = document.createElement('option');
+            opt.value = p; opt.textContent = p;
+            select.appendChild(opt);
+        });
+
+        function buildWaterPopup(w) {
+            const dir = isEn() ? 'ltr' : 'rtl';
+            const name = waterDisplayName(w);
+            return `
+                <div style="text-align:center;font-family:'Vazirmatn',Tahoma;direction:${dir};min-width:150px;padding:4px;">
+                    <b style="font-size:14px;color:#0d9488;">💧 ${name}</b><br>
+                    <span style="color:#555;font-size:12px;">${tr('map.type', 'نوع')}: <b>${waterTypeLabel(w.type)}</b></span><br>
+                    <span style="color:#888;font-size:11px;">📍 ${w.province}</span><br>
+                    <a href="abshar-rudkhane.html" style="
+                        display:inline-block;margin-top:8px;padding:5px 12px;
+                        background:#0d9488;color:#fff;border-radius:100px;
+                        font-size:12px;font-weight:700;text-decoration:none;
+                    ">${tr('map.viewWater', 'مشاهده فهرست ←')}</a>
+                </div>`;
+        }
+
+        function renderWater(list) {
+            allWaterMarkers.forEach(m => map.removeLayer(m));
+            allWaterMarkers = [];
+            list.forEach(w => {
+                allWaterMarkers.push(L.marker([w.lat, w.lng], {
+                    icon: waterIcon,
+                    title: waterDisplayName(w)
+                }).addTo(map).bindPopup(buildWaterPopup(w)));
+            });
+            document.getElementById('water-count').textContent =
+                tr('map.waterCount', '{n} مورد نمایش داده می‌شود').replace('{n}', locNum(list.length));
+        }
+
+        mapWaterRender = renderWater;
+
+        function applyWaterFilter() {
+            const search = document.getElementById('water-search').value.trim().toLowerCase();
+            const province = document.getElementById('water-filter').value;
+            const type = document.getElementById('water-type-filter').value;
+            const filtered = waterData.filter(w => {
+                const names = [w.name, w.nameEn || ''].join(' ').toLowerCase();
+                const matchName = !search || names.includes(search);
+                const matchProv = province === 'all' || w.province === province;
+                const matchType = type === 'all' || w.type === type;
+                return matchName && matchProv && matchType;
+            });
+            renderWater(filtered);
+        }
+
+        mapWaterFilter = applyWaterFilter;
+        renderWater(waterData);
+
+        document.getElementById('water-search').addEventListener('input', applyWaterFilter);
+        document.getElementById('water-filter').addEventListener('change', applyWaterFilter);
+        document.getElementById('water-type-filter').addEventListener('change', applyWaterFilter);
+
+        console.log(`✅ ${waterData.length} آبشار/رودخانه بارگذاری شد`);
+    })
+    .catch(err => {
+        console.error('❌ خطا در بارگذاری water-features.json:', err);
+        const el = document.getElementById('water-count');
+        if (el) el.textContent = tr('map.loadError', 'خطا در بارگذاری داده');
+    });
+
 window.refreshMapPanels = function () {
     if (!document.getElementById('map')) return;
     const mSearch = document.getElementById('mountain-search');
     const sSearch = document.getElementById('shelter-search');
     const cSearch = document.getElementById('climbing-search');
+    const wSearch = document.getElementById('water-search');
     const mVal = mSearch ? mSearch.value : '';
     const sVal = sSearch ? sSearch.value : '';
     const cVal = cSearch ? cSearch.value : '';
+    const wVal = wSearch ? wSearch.value : '';
     const mProv = document.getElementById('mountain-filter') ? document.getElementById('mountain-filter').value : 'all';
     const mHeight = document.getElementById('mountain-height-filter') ? document.getElementById('mountain-height-filter').value : 'all';
     const sProv = document.getElementById('shelter-filter') ? document.getElementById('shelter-filter').value : 'all';
     const cProv = document.getElementById('climbing-filter') ? document.getElementById('climbing-filter').value : 'all';
+    const wProv = document.getElementById('water-filter') ? document.getElementById('water-filter').value : 'all';
+    const wType = document.getElementById('water-type-filter') ? document.getElementById('water-type-filter').value : 'all';
 
     mountainPanel.innerHTML = buildMountainPanelHtml();
     shelterPanel.innerHTML = buildShelterPanelHtml();
     climbingPanel.innerHTML = buildClimbingPanelHtml();
+    if (waterPanel) waterPanel.innerHTML = buildWaterPanelHtml();
     layoutMapPanels();
 
     if (mountainData.length && mapMountainRender) {
@@ -970,6 +1122,23 @@ window.refreshMapPanels = function () {
         document.getElementById('climbing-search').addEventListener('input', mapClimbingFilter);
         document.getElementById('climbing-filter').addEventListener('change', mapClimbingFilter);
         mapClimbingFilter();
+    }
+
+    if (waterData.length && waterPanel) {
+        const select = document.getElementById('water-filter');
+        const typeSelect = document.getElementById('water-type-filter');
+        [...new Set(waterData.map(w => w.province))].sort().forEach(p => {
+            const opt = document.createElement('option');
+            opt.value = p; opt.textContent = p;
+            if (p === wProv) opt.selected = true;
+            select.appendChild(opt);
+        });
+        if (typeSelect) typeSelect.value = wType;
+        document.getElementById('water-search').value = wVal;
+        document.getElementById('water-search').addEventListener('input', mapWaterFilter);
+        document.getElementById('water-filter').addEventListener('change', mapWaterFilter);
+        document.getElementById('water-type-filter').addEventListener('change', mapWaterFilter);
+        mapWaterFilter();
     }
 };
 

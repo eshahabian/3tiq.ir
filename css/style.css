@@ -431,8 +431,9 @@ body.dark-mode .moon-icon { display: block; }
 }
 
 #map .map-search-panel--mountains { top: 110px; }
-#map .map-search-panel--shelters { top: 310px; }
-#map .map-search-panel--climbing { top: 470px; }
+#map .map-search-panel--shelters { top: 300px; }
+#map .map-search-panel--climbing { top: 450px; }
+#map .map-search-panel--water { top: 600px; }
 
 .range-map-panel h4 {
     margin: 0 0 8px;

@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>آبشارها و رودخانه‌های ایران | سه تیغ</title>
+    <meta name="description" content="فهرست آبشارها و رودخانه‌های مهم ایران — مسیرهای کوهنوردی، منابع آب و طبیعت‌گردی کوهستان">
+    <link rel="canonical" href="https://3tiq.ir/abshar-rudkhane.html">
+    <meta property="og:title" content="آبشارها و رودخانه‌های ایران | سه تیغ">
+    <meta property="og:description" content="آبشارها و رودخانه‌های کوهستان ایران — فیلتر بر اساس نوع و استان">
+    <meta property="og:url" content="https://3tiq.ir/abshar-rudkhane.html">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://3tiq.ir/images/blog/flora.png">
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link href="https://cdn.fontcdn.ir/Font/Persian/Vazirmatn/Vazirmatn.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/i18n.css">
+    <link rel="stylesheet" href="css/site-enhancements.css">
+    <link rel="manifest" href="manifest.json">
+    <link rel="stylesheet" href="https://static.neshan.org/sdk/leaflet/1.4.0/leaflet.css">
+    <script src="https://static.neshan.org/sdk/leaflet/1.4.0/leaflet.js" defer></script>
+    <style>
+        .wf-eyebrow {
+            display: inline-block;
+            padding: .35rem 1rem;
+            border-radius: 100px;
+            border: 1px solid rgba(13,148,136,.45);
+            background: rgba(13,148,136,.12);
+            color: #5eead4;
+            font-size: .78rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+        }
+        .wf-hero {
+            position: relative;
+            min-height: 42vh;
+            display: flex;
+            align-items: flex-end;
+            margin-top: var(--header-height);
+            overflow: hidden;
+            background: linear-gradient(135deg, #0c4a6e 0%, #0f766e 55%, #134e4a 100%);
+        }
+        .wf-hero-bg {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            opacity: .22;
+        }
+        .wf-hero-inner {
+            position: relative;
+            z-index: 1;
+            padding: 3rem 0 2.5rem;
+        }
+        .wf-hero h1 {
+            font-size: clamp(1.8rem, 5vw, 3rem);
+            font-weight: 900;
+            color: #fff;
+            margin-bottom: .6rem;
+        }
+        .wf-hero p {
+            color: rgba(255,255,255,.82);
+            max-width: 36rem;
+            line-height: 1.85;
+        }
+        .wf-section { padding: 3rem 0; }
+        .wf-section.alt { background: var(--light-bg); }
+        .wf-section-title {
+            font-size: 1.5rem;
+            font-weight: 900;
+            text-align: center;
+            margin-bottom: .5rem;
+        }
+        .wf-section-sub {
+            text-align: center;
+            color: var(--text-light);
+            margin-bottom: 2rem;
+            font-size: .92rem;
+        }
+        .wf-toolbar {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1rem;
+        }
+        .wf-search {
+            flex: 1;
+            min-width: min(100%, 260px);
+            padding: 0.65rem 1rem;
+            border: 1px solid rgba(58,50,38,.15);
+            border-radius: 100px;
+            font-family: inherit;
+            font-size: 0.9rem;
+            outline: none;
+        }
+        .wf-search:focus { border-color: #0d9488; }
+        .wf-count { font-size: 0.85rem; color: var(--text-light); font-weight: 600; }
+        .wf-tabs {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-bottom: 1rem;
+        }
+        .wf-tab {
+            padding: 0.45rem 0.95rem;
+            border: 1px solid rgba(58,50,38,.12);
+            border-radius: 100px;
+            background: var(--white);
+            font-family: inherit;
+            font-size: 0.8rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+            color: var(--text-dark);
+            white-space: nowrap;
+        }
+        .wf-tab:hover { border-color: #0d9488; color: #0d9488; }
+        .wf-tab.active {
+            background: #0d9488;
+            border-color: #0d9488;
+            color: #fff;
+        }
+        .wf-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr));
+            gap: 1.25rem;
+        }
+        .wf-card {
+            background: var(--white);
+            border-radius: 1rem;
+            overflow: hidden;
+            border: 1px solid rgba(58,50,38,.08);
+            box-shadow: 0 4px 18px rgba(44,36,22,.06);
+            display: flex;
+            flex-direction: column;
+            animation: fadeUp .45s ease both;
+        }
+        .wf-card--top { border-color: rgba(13,148,136,.25); }
+        .wf-card-img { aspect-ratio: 16/10; overflow: hidden; background: var(--light-bg); }
+        .wf-card-img img { width: 100%; height: 100%; object-fit: cover; }
+        .wf-card-body { padding: 1.1rem 1.2rem 1.25rem; flex: 1; display: flex; flex-direction: column; }
+        .wf-card-head { display: flex; justify-content: space-between; align-items: flex-start; gap: .5rem; margin-bottom: .5rem; }
+        .wf-card-tags { display: flex; gap: .35rem; align-items: center; flex-wrap: wrap; }
+        .wf-type {
+            font-size: .68rem;
+            font-weight: 800;
+            padding: .2rem .65rem;
+            border-radius: 100px;
+        }
+        .wf-type--waterfall { background: rgba(14,165,233,.15); color: #0369a1; }
+        .wf-type--river { background: rgba(13,148,136,.15); color: #0f766e; }
+        .wf-region { font-size: .72rem; color: var(--text-light); white-space: nowrap; }
+        .wf-card-name { font-size: 1rem; font-weight: 800; margin-bottom: .45rem; line-height: 1.45; }
+        .wf-card-desc { font-size: .82rem; color: var(--text-light); line-height: 1.75; flex: 1; margin-bottom: .85rem; }
+        .wf-meta {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: .5rem;
+            margin-bottom: .75rem;
+            font-size: .72rem;
+        }
+        .wf-meta-label { display: block; color: var(--text-light); margin-bottom: .1rem; }
+        .wf-meta-value { font-weight: 700; color: var(--text-dark); }
+        .wf-peaks { margin-bottom: .65rem; }
+        .wf-peak-link {
+            font-size: .72rem;
+            color: #0d9488;
+            text-decoration: none;
+            font-weight: 700;
+            margin-left: .5rem;
+        }
+        .wf-card-foot { margin-top: auto; }
+        .wf-map-btn {
+            font-size: .78rem;
+            font-weight: 600;
+            color: #0d9488;
+            background: none;
+            cursor: pointer;
+            padding: .35rem .9rem;
+            border: 1px solid rgba(13,148,136,.4);
+            border-radius: 100px;
+            transition: var(--transition);
+            font-family: inherit;
+        }
+        .wf-map-btn:hover { background: rgba(13,148,136,.1); }
+        .wf-tips {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+            gap: 1rem;
+            max-width: 56rem;
+            margin: 0 auto;
+        }
+        .wf-tip {
+            background: var(--white);
+            border-radius: .85rem;
+            padding: 1.1rem 1.2rem;
+            border-right: 4px solid #0d9488;
+            box-shadow: 0 3px 12px rgba(44,36,22,.06);
+        }
+        .wf-tip h3 { font-size: .95rem; font-weight: 800; margin-bottom: .45rem; }
+        .wf-tip p { font-size: .85rem; color: var(--text-light); line-height: 1.75; }
+        .wf-loading { grid-column: 1 / -1; text-align: center; color: var(--text-light); padding: 2rem; }
+        @keyframes fadeUp {
+            from { opacity: 0; transform: translateY(12px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @media (max-width: 600px) { .wf-meta { grid-template-columns: 1fr; } }
+        body.dark-mode .wf-card, body.dark-mode .wf-tip { background: #232323; border-color: rgba(255,255,255,.08); }
+        body.dark-mode .wf-tab { background: #2a2a2a; border-color: rgba(255,255,255,.1); color: #ddd; }
+        body.dark-mode .wf-search { background: #2a2a2a; border-color: rgba(255,255,255,.12); color: #eee; }
+    </style>
+</head>
+<body>
+
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <a href="index.html"><img src="logo.png" alt="سه تیغ" class="logo-img" width="140" height="70"></a>
+                </div>
+                <nav class="nav-menu" id="navMenu">
+                    <ul>
+                        <li><a href="index.html" data-i18n="nav.home">صفحه اصلی</a></li>
+                        <li class="has-dropdown">
+                            <a href="index.html#peaks" data-i18n="nav.ranges">رشته‌کوه‌های ایران</a>
+                            <ul class="dropdown">
+                                <li class="has-dropdown-sub">
+                                    <a href="#">البرز ◂</a>
+                                    <ul class="dropdown-sub">
+                                        <li><a href="alborz-gharbi.html">البرز غربی</a></li>
+                                        <li><a href="alborz-markazi.html">البرز مرکزی</a></li>
+                                        <li><a href="alborz-shargi.html">البرز شرقی</a></li>
+                                    </ul>
+                                </li>
+                                <li class="has-dropdown-sub">
+                                    <a href="#">زاگرس ◂</a>
+                                    <ul class="dropdown-sub">
+                                        <li><a href="zagros-shomal.html">زاگرس شمالی</a></li>
+                                        <li><a href="zagros-markazi.html">زاگرس مرکزی</a></li>
+                                        <li><a href="zagros-jonoob.html">زاگرس جنوبی</a></li>
+                                    </ul>
+                                </li>
+                                <li><a href="koohaye-markazi.html">کوه‌های مرکزی ایران</a></li>
+                                <li><a href="koohaye-atashfeshani.html">کوه‌های آتشفشانی و منفرد</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="panahgah.html" data-i18n="nav.shelters">پناهگاه‌ها</a></li>
+                        <li><a href="sakhre-nvardi.html" data-i18n="nav.climbing">صخره‌نوردی</a></li>
+                        <li><a href="abshar-rudkhane.html" class="active" data-i18n="nav.water">آبشار و رودخانه</a></li>
+                        <li class="has-dropdown">
+                            <a href="blog.html" data-i18n="nav.blog">وبلاگ</a>
+                            <ul class="dropdown">
+                                <li><a href="blog.html" data-i18n="guides.nav.articles">مقالات</a></li>
+                                <li><a href="blog-guides.html" data-i18n="nav.ascentGuides">راهنمای صعود</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="assistant.html" data-i18n="nav.assistant">دستیار</a></li>
+                        <li><a href="about.html" data-i18n="nav.about">درباره من</a></li>
+                    </ul>
+                </nav>
+                <div class="nav-overlay" id="navOverlay"></div>
+                <div class="header-actions">
+                    <div class="lang-switch" id="langSwitch" role="group" aria-label="Language">
+                        <button type="button" class="lang-switch-btn active" data-lang="fa" aria-pressed="true">فا</button>
+                        <button type="button" class="lang-switch-btn" data-lang="en" aria-pressed="false">EN</button>
+                    </div>
+                    <button class="theme-toggle" id="themeToggle" data-i18n-attr="aria-label:nav.theme" aria-label="تغییر تم">
+                        <svg class="sun-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/></svg>
+                        <svg class="moon-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                    </button>
+                    <button class="mobile-menu-toggle" id="mobileMenuToggle" data-i18n-attr="aria-label:nav.menu" aria-label="منو"><span></span><span></span><span></span></button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="wf-hero">
+        <img class="wf-hero-bg" src="images/blog/flora.png" alt="" loading="eager">
+        <div class="container wf-hero-inner">
+            <span class="wf-eyebrow" data-i18n="water.badge">💧 آب و طبیعت</span>
+            <h1 data-i18n="water.title">آبشارها و رودخانه‌های ایران</h1>
+            <p data-i18n="water.heroDesc">آبشارهای مسیر کوهنوردی، رودخانه‌های منبع آب و جاذبه‌های طبیعی کوهستان — جدا از راهنمای صعود قله‌ها</p>
+        </div>
+    </section>
+
+    <section class="wf-section">
+        <div class="container">
+            <h2 class="wf-section-title" data-i18n="water.listTitle">همه آبشارها و رودخانه‌ها</h2>
+            <p class="wf-section-sub" data-i18n="water.listSub">فیلتر بر اساس نوع (آبشار / رودخانه) و استان</p>
+            <div class="wf-toolbar">
+                <input type="search" id="waterSearch" class="wf-search" data-i18n-attr="placeholder:water.searchPh" placeholder="جستجوی نام، استان یا توضیح...">
+                <span class="wf-count" id="waterCount"></span>
+            </div>
+            <div class="wf-tabs" id="waterTypeTabs"></div>
+            <div class="wf-tabs" id="waterProvinceTabs"></div>
+            <div class="wf-grid" id="waterGrid">
+                <p class="wf-loading" data-i18n="common.loading">در حال بارگذاری...</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="wf-section alt">
+        <div class="container">
+            <h2 class="wf-section-title" data-i18n="water.tipsTitle">نکات کوهنوردی کنار آب</h2>
+            <div class="wf-tips">
+                <div class="wf-tip">
+                    <h3 data-i18n="water.tip1Title">آب‌یابی در مسیر</h3>
+                    <p data-i18n="water.tip1">رودخانه‌های کوهستان منبع اصلی آب هستند — همیشه روش تصفیه یا جوشاندن داشته باشید.</p>
+                </div>
+                <div class="wf-tip">
+                    <h3 data-i18n="water.tip2Title">باران و آبشار</h3>
+                    <p data-i18n="water.tip2">در زاگرس و شمال، باران ناگهانی مسیر را خطرناک می‌کند — لباس ضدآب و برنامه جایگزین.</p>
+                </div>
+                <div class="wf-tip">
+                    <h3 data-i18n="water.tip3Title">Leave No Trace</h3>
+                    <p data-i18n="water.tip3">زباله و شوینده را وارد آب نکنید — <a href="blog/blog-leave-no-trace-global.html">اصول LNT</a>.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="ph-map-modal" id="wfMapModal">
+        <div class="ph-map-modal-overlay" id="wfMapModalOverlay"></div>
+        <div class="ph-map-modal-box">
+            <div class="ph-map-modal-head">
+                <span id="wfMapModalTitle"></span>
+                <button type="button" class="ph-map-modal-close" id="wfMapModalClose" data-i18n-attr="aria-label:common.close" aria-label="بستن">&times;</button>
+            </div>
+            <div id="wfModalMap" class="ph-map-modal-map"></div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>© <span data-i18n="hero.brand">سه تیغ</span> — <span data-i18n="water.footer">آبشارها و رودخانه‌های ایران</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop" data-i18n-attr="aria-label:common.backToTop" aria-label="برگشت به بالا">↑</button>
+
+    <script src="js/site-config.js"></script>
+    <script src="js/footer-snippet.js"></script>
+    <script src="js/i18n-boot.js" defer></script>
+    <script src="js/i18n.js" defer></script>
+    <script src="js/site-chrome.js" defer></script>
+    <script src="js/app.js" defer></script>
+    <script src="js/water-page.js" defer></script>
+    <script src="js/site-enhancements.js" defer></script>
+</body>
+</html>
