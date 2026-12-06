@@ -367,7 +367,7 @@ body.dark-mode .moon-icon { display: block; }
    ============================================= */
 .hero-map {
     position: relative;
-    height: calc(100dvh - 12rem);
+    height: calc(100dvh - 6rem);
     min-height: 560px;
     overflow: hidden;
 }
@@ -1723,7 +1723,7 @@ body.dark-mode .light-bg {
     }
 
     .hero-map {
-        height: calc(100dvh - 8rem);
+        height: calc(100dvh - 4rem);
         min-height: 460px;
         width: 100%;
         max-width: 100vw;
