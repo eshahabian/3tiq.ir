@@ -26,3 +26,10 @@ RewriteRule ^mountain-profile\.html$ /peaks/damavand.html [R=301,L,NC]
 
 # canonical اشتباه وبلاگ دماوند
 RewriteRule ^blog/blog-damavand-guide\.html$ /blog-damavand-guide.html [R=301,L,NC]
+
+# ThreeTiq PHP CMS: keep the legacy redirects above these rules.
+DirectoryIndex index.html
+RewriteRule ^$ 3tiq-admin/render.php?page=index.html [END]
+RewriteRule ^((?:blog/|peaks/)?[a-zA-Z0-9_-]+\.html)$ 3tiq-admin/render.php?page=$1 [END]
+RewriteRule ^((?:images/[^?]+|logo|favicon)\.(?:png|jpe?g|webp))$ 3tiq-admin/media.php?asset=$1 [END,NC]
+RewriteRule ^((?:data|js)/[a-zA-Z0-9_-]+\.json)$ 3tiq-admin/data.php?file=$1 [END]

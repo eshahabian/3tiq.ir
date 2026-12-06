@@ -1,0 +1,1 @@
+document.body.classList.add('has-site-header');function initCmsChrome(){if(window.HeaderSnippet)window.HeaderSnippet.initChrome()}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',initCmsChrome);else initCmsChrome();

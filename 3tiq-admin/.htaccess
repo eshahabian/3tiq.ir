@@ -1,0 +1,9 @@
+Options -Indexes
+DirectoryIndex index.php
+<FilesMatch "^(core\.php|config\.php|(?:site|chrome)\.json|.*\.(?:bak|tmp|log))$">
+Require all denied
+</FilesMatch>
+
+<FilesMatch "^(app|login)\.html$">
+Require all denied
+</FilesMatch>

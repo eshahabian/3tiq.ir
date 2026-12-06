@@ -518,6 +518,10 @@ function climbingDisplayName(c) {
     return isEn() && c.nameEn ? c.nameEn : c.name;
 }
 
+function mapSearchHost() {
+    return document.querySelector('.hero-map') || document.getElementById('map');
+}
+
 function layoutMapPanels() {
     const rtl = !isEn();
     function sideRight(panel) {
@@ -658,7 +662,7 @@ function buildMountainPanelHtml() {
 }
 
 mountainPanel.innerHTML = buildMountainPanelHtml();
-document.getElementById('map').appendChild(mountainPanel);
+mapSearchHost().appendChild(mountainPanel);
 
 let allMountainMarkers = [];
 let mountainData = [];
@@ -810,7 +814,7 @@ function buildShelterPanelHtml() {
 }
 
 shelterPanel.innerHTML = buildShelterPanelHtml();
-document.getElementById('map').appendChild(shelterPanel);
+mapSearchHost().appendChild(shelterPanel);
 layoutMapPanels();
 
 // مسیر صحیح: فایل shelters.json داخل پوشه js باشد
@@ -915,7 +919,7 @@ function buildClimbingPanelHtml() {
 }
 
 climbingPanel.innerHTML = buildClimbingPanelHtml();
-document.getElementById('map').appendChild(climbingPanel);
+mapSearchHost().appendChild(climbingPanel);
 layoutMapPanels();
 
 let allClimbingMarkers = [];
@@ -1060,7 +1064,7 @@ function buildWaterPanelHtml() {
 }
 
 waterPanel.innerHTML = buildWaterPanelHtml();
-document.getElementById('map').appendChild(waterPanel);
+mapSearchHost().appendChild(waterPanel);
 layoutMapPanels();
 
 let allWaterMarkers = [];

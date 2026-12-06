@@ -417,10 +417,11 @@ body.dark-mode .moon-icon { display: block; }
 .range-map-panel--shelters { top: 280px; }
 .range-map-panel--climbing { top: 450px; }
 
-#map .map-search-panel {
+/* بیرون از #map تا گرادیان هیرو (z-index: 2) باکس پایینی را محو نکند */
+.hero-map .map-search-panel {
     position: absolute;
     right: 10px;
-    z-index: 900;
+    z-index: 5;
     background: rgba(255, 255, 255, 0.97);
     border-radius: 12px;
     padding: 12px;
@@ -428,12 +429,13 @@ body.dark-mode .moon-icon { display: block; }
     width: 220px;
     max-width: calc(50% - 16px);
     font-family: 'Vazirmatn', Tahoma, sans-serif;
+    pointer-events: auto;
 }
 
-#map .map-search-panel--mountains { top: 110px; right: 10px; left: auto; }
-#map .map-search-panel--shelters { top: 300px; right: 10px; left: auto; }
-#map .map-search-panel--climbing { top: 110px; left: 10px; right: auto; }
-#map .map-search-panel--water { top: 280px; left: 10px; right: auto; }
+.hero-map .map-search-panel--mountains { top: 110px; right: 10px; left: auto; }
+.hero-map .map-search-panel--shelters { top: 300px; right: 10px; left: auto; }
+.hero-map .map-search-panel--climbing { top: 110px; left: 10px; right: auto; }
+.hero-map .map-search-panel--water { top: 280px; left: 10px; right: auto; }
 
 .range-map-panel h4 {
     margin: 0 0 8px;
@@ -1790,34 +1792,34 @@ body.dark-mode .light-bg {
         bottom: 5.5rem;
     }
 
-    #map .map-search-panel {
+    .hero-map .map-search-panel {
         left: var(--page-gutter);
         right: var(--page-gutter);
         width: auto;
         max-width: none;
     }
 
-    #map .map-search-panel--mountains {
+    .hero-map .map-search-panel--mountains {
         top: calc(var(--header-height) + 0.75rem);
         left: auto;
         right: var(--page-gutter);
     }
 
-    #map .map-search-panel--shelters {
+    .hero-map .map-search-panel--shelters {
         top: auto;
         bottom: 5.5rem;
         left: auto;
         right: var(--page-gutter);
     }
 
-    #map .map-search-panel--climbing {
+    .hero-map .map-search-panel--climbing {
         top: calc(var(--header-height) + 0.75rem);
         left: var(--page-gutter);
         right: auto;
         bottom: auto;
     }
 
-    #map .map-search-panel--water {
+    .hero-map .map-search-panel--water {
         top: auto;
         bottom: 1rem;
         left: var(--page-gutter);

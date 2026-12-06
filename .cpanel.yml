@@ -2,4 +2,5 @@
 deployment:
   tasks:
     - export DEPLOYPATH=/home/tiqir1/public_html/
-    - /bin/cp -R * $DEPLOYPATH
+    - /bin/cp -R *.html *.png *.json *.xml robots.txt sw.js css js images data blog peaks 3tiq-admin $DEPLOYPATH
+    - /bin/cp .htaccess $DEPLOYPATH

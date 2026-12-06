@@ -1,2 +1,7 @@
 .env
 node_modules/
+
+# Never publish CMS runtime data or owner credentials
+.3tiq-cms-*/
+3tiq-private/
+.admin-test-*/

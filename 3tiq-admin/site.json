@@ -1,0 +1,3328 @@
+{
+  "pages": [
+    {
+      "id": "about",
+      "href": "about.html",
+      "title": "درباره من | عماد شهابیان — DevOps Engineer"
+    },
+    {
+      "id": "abshar-rudkhane",
+      "href": "abshar-rudkhane.html",
+      "title": "آبشارها و رودخانه‌های ایران | سه تیغ"
+    },
+    {
+      "id": "alborz-gharbi",
+      "href": "alborz-gharbi.html",
+      "title": "البرز غربی | سه تیغ"
+    },
+    {
+      "id": "alborz-markazi",
+      "href": "alborz-markazi.html",
+      "title": "البرز مرکزی | سه تیغ"
+    },
+    {
+      "id": "alborz-shargi",
+      "href": "alborz-shargi.html",
+      "title": "البرز شرقی | سه تیغ"
+    },
+    {
+      "id": "assistant",
+      "href": "assistant.html",
+      "title": "دستیار کوهنوردی | سه تیغ"
+    },
+    {
+      "id": "blog-damavand-guide",
+      "href": "blog-damavand-guide.html",
+      "title": "راهنمای کامل صعود دماوند | سه تیغ"
+    },
+    {
+      "id": "blog-guides",
+      "href": "blog-guides.html",
+      "title": "راهنمای صعود | سه تیغ"
+    },
+    {
+      "id": "blog",
+      "href": "blog.html",
+      "title": "وبلاگ کوهنوردی | سه تیغ"
+    },
+    {
+      "id": "home",
+      "href": "index.html",
+      "title": "سه تیغ | راهنمای جامع کوهنوردی ایران"
+    },
+    {
+      "id": "koohaye-atashfeshani",
+      "href": "koohaye-atashfeshani.html",
+      "title": "کوه‌های آتشفشانی و منفرد | سه تیغ"
+    },
+    {
+      "id": "koohaye-markazi",
+      "href": "koohaye-markazi.html",
+      "title": "کوه‌های مرکزی ایران | سه تیغ"
+    },
+    {
+      "id": "panahgah",
+      "href": "panahgah.html",
+      "title": "پناهگاه‌های کوهستان | سه تیغ"
+    },
+    {
+      "id": "sakhre-nvardi",
+      "href": "sakhre-nvardi.html",
+      "title": "صخره‌نوردی ایران | سه تیغ"
+    },
+    {
+      "id": "zagros-jonoob",
+      "href": "zagros-jonoob.html",
+      "title": "زاگرس جنوبی | سه تیغ"
+    },
+    {
+      "id": "zagros-markazi",
+      "href": "zagros-markazi.html",
+      "title": "زاگرس مرکزی | سه تیغ"
+    },
+    {
+      "id": "zagros-shomal",
+      "href": "zagros-shomal.html",
+      "title": "زاگرس شمالی | سه تیغ"
+    },
+    {
+      "id": "blog--blog-acclimatization",
+      "href": "blog/blog-acclimatization.html",
+      "title": "آکلیماتاسیون — قانون «برو بالا، پایین بخواب» | سه تیغ"
+    },
+    {
+      "id": "blog--blog-alamkooh-intro",
+      "href": "blog/blog-alamkooh-intro.html",
+      "title": "علم‌کوه — دیواره‌ای که کوهنوردان حرفه‌ای را می‌خواند | سه تیغ"
+    },
+    {
+      "id": "blog--blog-altitude-sickness",
+      "href": "blog/blog-altitude-sickness.html",
+      "title": "ارتفاع‌زدگی چیست و چطور از آن جلوگیری کنیم | سه تیغ"
+    },
+    {
+      "id": "blog--blog-beginner-peaks",
+      "href": "blog/blog-beginner-peaks.html",
+      "title": "۵ قله مناسب برای شروع کوهنوردی جدی | سه تیغ"
+    },
+    {
+      "id": "blog--blog-dena-guide",
+      "href": "blog/blog-dena-guide.html",
+      "title": "راهنمای صعود دنا — بانوی کوه‌های ایران | سه تیغ"
+    },
+    {
+      "id": "blog--blog-eshterankoh-guide",
+      "href": "blog/blog-eshterankoh-guide.html",
+      "title": "راهنمای صعود اشترانکوه — کوه شترپشت لرستان | سه تیغ"
+    },
+    {
+      "id": "blog--blog-flora",
+      "href": "blog/blog-flora.html",
+      "title": "گیاهان دارویی کوهستان‌های ایران که باید بشناسی | سه تیغ"
+    },
+    {
+      "id": "blog--blog-hezar-guide",
+      "href": "blog/blog-hezar-guide.html",
+      "title": "راهنمای صعود هزار — پنجمین قله بلند ایران | سه تیغ"
+    },
+    {
+      "id": "blog--blog-hydration-high-altitude",
+      "href": "blog/blog-hydration-high-altitude.html",
+      "title": "آبرسانی در ارتفاع — چقدر آب باید بنوشی؟ | سه تیغ"
+    },
+    {
+      "id": "blog--blog-knots-guide",
+      "href": "blog/blog-knots-guide.html",
+      "title": "گره‌های ضروری کوهنوردی — آموزش تصویری | سه تیغ"
+    },
+    {
+      "id": "blog--blog-layering-system",
+      "href": "blog/blog-layering-system.html",
+      "title": "سیستم لباس سه‌لایه — راز راحتی در کوه | سه تیغ"
+    },
+    {
+      "id": "blog--blog-leave-no-trace-global",
+      "href": "blog/blog-leave-no-trace-global.html",
+      "title": "اصول Leave No Trace — استاندارد جهانی و کاربرد در ایران | سه تیغ"
+    },
+    {
+      "id": "blog--blog-navigation",
+      "href": "blog/blog-navigation.html",
+      "title": "مسیریابی در کوه بدون گوشی و اینترنت | سه تیغ"
+    },
+    {
+      "id": "blog--blog-pre-ascent-checklist",
+      "href": "blog/blog-pre-ascent-checklist.html",
+      "title": "چک‌لیست قبل از صعود — ۱۰ مورد ضروری | سه تیغ"
+    },
+    {
+      "id": "blog--blog-sabalan",
+      "href": "blog/blog-sabalan.html",
+      "title": "سبلان — آتشفشان خاموش با دریاچه‌ای در دهانه | سه تیغ"
+    },
+    {
+      "id": "blog--blog-sahand-guide",
+      "href": "blog/blog-sahand-guide.html",
+      "title": "راهنمای صعود سهند — آتشفشان عظیم آذربایجان | سه تیغ"
+    },
+    {
+      "id": "blog--blog-shirkooh-guide",
+      "href": "blog/blog-shirkooh-guide.html",
+      "title": "راهنمای صعود شیرکوه — بلندترین قله یزد | سه تیغ"
+    },
+    {
+      "id": "blog--blog-sun-uv-altitude",
+      "href": "blog/blog-sun-uv-altitude.html",
+      "title": "آفتاب و UV در ارتفاع — چرا در کوه سریع‌تر می‌سوزی؟ | سه تیغ"
+    },
+    {
+      "id": "blog--blog-ten-essentials-global",
+      "href": "blog/blog-ten-essentials-global.html",
+      "title": "ده وسیله ضروری (Ten Essentials) — استاندارد کوهنوردی جهانی | سه تیغ"
+    },
+    {
+      "id": "blog--blog-thunderstorm-safety",
+      "href": "blog/blog-thunderstorm-safety.html",
+      "title": "طوفان و رعد و برق در کوه — راهنمای امنیت تابستانی | سه تیغ"
+    },
+    {
+      "id": "blog--blog-tochal-guide",
+      "href": "blog/blog-tochal-guide.html",
+      "title": "راهنمای صعود توچال — نزدیک‌ترین قله بزرگ به تهران | سه تیغ"
+    },
+    {
+      "id": "blog--blog-two-day-ascent-plan",
+      "href": "blog/blog-two-day-ascent-plan.html",
+      "title": "برنامه‌ریزی صعود دو روزه — روز ورود، کمپ و روز قله | سه تیغ"
+    },
+    {
+      "id": "blog--blog-weather-check",
+      "href": "blog/blog-weather-check.html",
+      "title": "چطور قبل از صعود آب‌وهوا را چک کنیم؟ | سه تیغ"
+    },
+    {
+      "id": "blog--blog-winter-gear",
+      "href": "blog/blog-winter-gear.html",
+      "title": "چک‌لیست کامل تجهیزات کوهنوردی زمستانه | سه تیغ"
+    },
+    {
+      "id": "blog--blog-zardkooh-guide",
+      "href": "blog/blog-zardkooh-guide.html",
+      "title": "راهنمای صعود زردکوه بختیاری — بلندترین قله زاگرس | سه تیغ"
+    },
+    {
+      "id": "peaks--aghdagh-khalkhal",
+      "href": "peaks/aghdagh-khalkhal.html",
+      "title": "آق‌داغ خلخال | سه تیغ"
+    },
+    {
+      "id": "peaks--alamkooh",
+      "href": "peaks/alamkooh.html",
+      "title": "علم‌کوه | سه تیغ"
+    },
+    {
+      "id": "peaks--alvand",
+      "href": "peaks/alvand.html",
+      "title": "الوند | سه تیغ"
+    },
+    {
+      "id": "peaks--asmankooh",
+      "href": "peaks/asmankooh.html",
+      "title": "آسمان‌کوه | سه تیغ"
+    },
+    {
+      "id": "peaks--atashkooh",
+      "href": "peaks/atashkooh.html",
+      "title": "آتشکوه | سه تیغ"
+    },
+    {
+      "id": "peaks--azadkooh",
+      "href": "peaks/azadkooh.html",
+      "title": "آزادکوه | سه تیغ"
+    },
+    {
+      "id": "peaks--barfanbar",
+      "href": "peaks/barfanbar.html",
+      "title": "برف‌انبار | سه تیغ"
+    },
+    {
+      "id": "peaks--barm-firouz",
+      "href": "peaks/barm-firouz.html",
+      "title": "برم فیروز | سه تیغ"
+    },
+    {
+      "id": "peaks--bazman",
+      "href": "peaks/bazman.html",
+      "title": "بزمان | سه تیغ"
+    },
+    {
+      "id": "peaks--beheshtabad",
+      "href": "peaks/beheshtabad.html",
+      "title": "بهشت‌آباد | سه تیغ"
+    },
+    {
+      "id": "peaks--boghroudagh",
+      "href": "peaks/boghroudagh.html",
+      "title": "بغرو داغ | سه تیغ"
+    },
+    {
+      "id": "peaks--bozghush",
+      "href": "peaks/bozghush.html",
+      "title": "بزقوش | سه تیغ"
+    },
+    {
+      "id": "peaks--chalchali",
+      "href": "peaks/chalchali.html",
+      "title": "چلچلی | سه تیغ"
+    },
+    {
+      "id": "peaks--chelcheragh",
+      "href": "peaks/chelcheragh.html",
+      "title": "چلچراغ | سه تیغ"
+    },
+    {
+      "id": "peaks--cheshme-shahi",
+      "href": "peaks/cheshme-shahi.html",
+      "title": "چشمه‌شاهی | سه تیغ"
+    },
+    {
+      "id": "peaks--dalab",
+      "href": "peaks/dalab.html",
+      "title": "دالاب | سه تیغ"
+    },
+    {
+      "id": "peaks--damavand",
+      "href": "peaks/damavand.html",
+      "title": "دماوند | سه تیغ"
+    },
+    {
+      "id": "peaks--darfak",
+      "href": "peaks/darfak.html",
+      "title": "درفک | سه تیغ"
+    },
+    {
+      "id": "peaks--dena-south",
+      "href": "peaks/dena-south.html",
+      "title": "قله جنوبی دنا | سه تیغ"
+    },
+    {
+      "id": "peaks--dena",
+      "href": "peaks/dena.html",
+      "title": "دنا | سه تیغ"
+    },
+    {
+      "id": "peaks--dobarar",
+      "href": "peaks/dobarar.html",
+      "title": "دوبرار | سه تیغ"
+    },
+    {
+      "id": "peaks--eshterankoh",
+      "href": "peaks/eshterankoh.html",
+      "title": "اشترانکوه | سه تیغ"
+    },
+    {
+      "id": "peaks--espidkamar",
+      "href": "peaks/espidkamar.html",
+      "title": "اسپیدکمر | سه تیغ"
+    },
+    {
+      "id": "peaks--espinas",
+      "href": "peaks/espinas.html",
+      "title": "اسپیناس | سه تیغ"
+    },
+    {
+      "id": "peaks--gelak",
+      "href": "peaks/gelak.html",
+      "title": "گلاک | سه تیغ"
+    },
+    {
+      "id": "peaks--gelidagh",
+      "href": "peaks/gelidagh.html",
+      "title": "گلیداغ | سه تیغ"
+    },
+    {
+      "id": "peaks--giroft-heights",
+      "href": "peaks/giroft-heights.html",
+      "title": "ارتفاعات جیرفت | سه تیغ"
+    },
+    {
+      "id": "peaks--hezar",
+      "href": "peaks/hezar.html",
+      "title": "هزار | سه تیغ"
+    },
+    {
+      "id": "peaks--jahanama",
+      "href": "peaks/jahanama.html",
+      "title": "جهان‌نما | سه تیغ"
+    },
+    {
+      "id": "peaks--janeston",
+      "href": "peaks/janeston.html",
+      "title": "جانستون | سه تیغ"
+    },
+    {
+      "id": "peaks--joupar",
+      "href": "peaks/joupar.html",
+      "title": "جوپار | سه تیغ"
+    },
+    {
+      "id": "peaks--kahar",
+      "href": "peaks/kahar.html",
+      "title": "کهار | سه تیغ"
+    },
+    {
+      "id": "peaks--karkas",
+      "href": "peaks/karkas.html",
+      "title": "کرکس | سه تیغ"
+    },
+    {
+      "id": "peaks--kebirkuh",
+      "href": "peaks/kebirkuh.html",
+      "title": "کبیرکوه | سه تیغ"
+    },
+    {
+      "id": "peaks--khaleno",
+      "href": "peaks/khaleno.html",
+      "title": "خلنو | سه تیغ"
+    },
+    {
+      "id": "peaks--kharsan",
+      "href": "peaks/kharsan.html",
+      "title": "خرسان | سه تیغ"
+    },
+    {
+      "id": "peaks--khashchal",
+      "href": "peaks/khashchal.html",
+      "title": "خشچال | سه تیغ"
+    },
+    {
+      "id": "peaks--khoshyeilagh",
+      "href": "peaks/khoshyeilagh.html",
+      "title": "خوش‌ییلاق | سه تیغ"
+    },
+    {
+      "id": "peaks--kolakchal",
+      "href": "peaks/kolakchal.html",
+      "title": "کلکچال | سه تیغ"
+    },
+    {
+      "id": "peaks--kolonbastak",
+      "href": "peaks/kolonbastak.html",
+      "title": "کلون‌بستک | سه تیغ"
+    },
+    {
+      "id": "peaks--lalehzar",
+      "href": "peaks/lalehzar.html",
+      "title": "لاله‌زار | سه تیغ"
+    },
+    {
+      "id": "peaks--louvarak",
+      "href": "peaks/louvarak.html",
+      "title": "لوارک | سه تیغ"
+    },
+    {
+      "id": "peaks--mehrchal",
+      "href": "peaks/mehrchal.html",
+      "title": "مهرچال | سه تیغ"
+    },
+    {
+      "id": "peaks--mishodagh",
+      "href": "peaks/mishodagh.html",
+      "title": "میشو داغ | سه تیغ"
+    },
+    {
+      "id": "peaks--naz",
+      "href": "peaks/naz.html",
+      "title": "ناز | سه تیغ"
+    },
+    {
+      "id": "peaks--nizva",
+      "href": "peaks/nizva.html",
+      "title": "نیزوا | سه تیغ"
+    },
+    {
+      "id": "peaks--pahnehhassar",
+      "href": "peaks/pahnehhassar.html",
+      "title": "پهنه‌حصار | سه تیغ"
+    },
+    {
+      "id": "peaks--palangchal",
+      "href": "peaks/palangchal.html",
+      "title": "پلنگ‌چال | سه تیغ"
+    },
+    {
+      "id": "peaks--palungarden",
+      "href": "peaks/palungarden.html",
+      "title": "پالون‌گردن | سه تیغ"
+    },
+    {
+      "id": "peaks--paraw",
+      "href": "peaks/paraw.html",
+      "title": "پراو | سه تیغ"
+    },
+    {
+      "id": "peaks--pirgardkooh",
+      "href": "peaks/pirgardkooh.html",
+      "title": "پیرگردکوه | سه تیغ"
+    },
+    {
+      "id": "peaks--pirzan-kolum",
+      "href": "peaks/pirzan-kolum.html",
+      "title": "پیرزن‌کلوم | سه تیغ"
+    },
+    {
+      "id": "peaks--poolvar",
+      "href": "peaks/poolvar.html",
+      "title": "پلوار | سه تیغ"
+    },
+    {
+      "id": "peaks--qalat",
+      "href": "peaks/qalat.html",
+      "title": "قلات | سه تیغ"
+    },
+    {
+      "id": "peaks--qoshadagh",
+      "href": "peaks/qoshadagh.html",
+      "title": "قوشاداغ | سه تیغ"
+    },
+    {
+      "id": "peaks--rizan",
+      "href": "peaks/rizan.html",
+      "title": "ریزان | سه تیغ"
+    },
+    {
+      "id": "peaks--sabalan",
+      "href": "peaks/sabalan.html",
+      "title": "سبلان | سه تیغ"
+    },
+    {
+      "id": "peaks--safinkooh",
+      "href": "peaks/safinkooh.html",
+      "title": "سفین‌کوه | سه تیغ"
+    },
+    {
+      "id": "peaks--sahand",
+      "href": "peaks/sahand.html",
+      "title": "سهند | سه تیغ"
+    },
+    {
+      "id": "peaks--sakhvid",
+      "href": "peaks/sakhvid.html",
+      "title": "سخوید | سه تیغ"
+    },
+    {
+      "id": "peaks--samamos",
+      "href": "peaks/samamos.html",
+      "title": "سماموس | سه تیغ"
+    },
+    {
+      "id": "peaks--sarchal",
+      "href": "peaks/sarchal.html",
+      "title": "سرکچال | سه تیغ"
+    },
+    {
+      "id": "peaks--sarlet",
+      "href": "peaks/sarlet.html",
+      "title": "سرلت | سه تیغ"
+    },
+    {
+      "id": "peaks--shahmoallem",
+      "href": "peaks/shahmoallem.html",
+      "title": "شاه‌معلم | سه تیغ"
+    },
+    {
+      "id": "peaks--shaho",
+      "href": "peaks/shaho.html",
+      "title": "شاهو | سه تیغ"
+    },
+    {
+      "id": "peaks--shahvar",
+      "href": "peaks/shahvar.html",
+      "title": "شاهوار | سه تیغ"
+    },
+    {
+      "id": "peaks--shirkoh",
+      "href": "peaks/shirkoh.html",
+      "title": "شیرکوه یزد | سه تیغ"
+    },
+    {
+      "id": "peaks--siah-sang",
+      "href": "peaks/siah-sang.html",
+      "title": "سیاه‌سنگ | سه تیغ"
+    },
+    {
+      "id": "peaks--sialan",
+      "href": "peaks/sialan.html",
+      "title": "سیالان | سه تیغ"
+    },
+    {
+      "id": "peaks--soutak",
+      "href": "peaks/soutak.html",
+      "title": "سوتک | سه تیغ"
+    },
+    {
+      "id": "peaks--taftan",
+      "href": "peaks/taftan.html",
+      "title": "تفتان | سه تیغ"
+    },
+    {
+      "id": "peaks--takht-soleiman",
+      "href": "peaks/takht-soleiman.html",
+      "title": "تخت سلیمان | سه تیغ"
+    },
+    {
+      "id": "peaks--tochal",
+      "href": "peaks/tochal.html",
+      "title": "توچال | سه تیغ"
+    },
+    {
+      "id": "peaks--varjin",
+      "href": "peaks/varjin.html",
+      "title": "ورجین | سه تیغ"
+    },
+    {
+      "id": "peaks--yakhchal",
+      "href": "peaks/yakhchal.html",
+      "title": "یخچال | سه تیغ"
+    },
+    {
+      "id": "peaks--zardkooh",
+      "href": "peaks/zardkooh.html",
+      "title": "زردکوه بختیاری | سه تیغ"
+    }
+  ],
+  "sources": [
+    {
+      "id": "data--js-mountains-json",
+      "href": "js/mountains.json",
+      "title": "داده‌ها: قله‌ها",
+      "preview": "home",
+      "kind": "json"
+    },
+    {
+      "id": "data--js-shelters-json",
+      "href": "js/shelters.json",
+      "title": "داده‌ها: پناهگاه‌ها",
+      "preview": "panahgah",
+      "kind": "json"
+    },
+    {
+      "id": "data--data-water-features-json",
+      "href": "data/water-features.json",
+      "title": "داده‌ها: آبشار و رودخانه",
+      "preview": "abshar-rudkhane",
+      "kind": "json"
+    },
+    {
+      "id": "data--data-climbing-spots-json",
+      "href": "data/climbing-spots.json",
+      "title": "داده‌ها: صخره‌نوردی",
+      "preview": "sakhre-nvardi",
+      "kind": "json"
+    },
+    {
+      "id": "data--data-blog-posts-json",
+      "href": "data/blog-posts.json",
+      "title": "داده‌ها: مقالات وبلاگ",
+      "preview": "blog",
+      "kind": "json"
+    },
+    {
+      "id": "data--data-ascent-guides-json",
+      "href": "data/ascent-guides.json",
+      "title": "داده‌ها: راهنماهای صعود",
+      "preview": "blog-guides",
+      "kind": "json"
+    },
+    {
+      "id": "data--data-profile-json",
+      "href": "data/profile.json",
+      "title": "داده‌ها: درباره من",
+      "preview": "about",
+      "kind": "json"
+    },
+    {
+      "id": "data--data-peak-meta-json",
+      "href": "data/peak-meta.json",
+      "title": "داده‌ها: اطلاعات قله‌ها",
+      "preview": "home",
+      "kind": "json"
+    },
+    {
+      "id": "data--data-routes-json",
+      "href": "data/routes.json",
+      "title": "داده‌ها: مسیرها",
+      "preview": "home",
+      "kind": "json"
+    },
+    {
+      "id": "data--data-shelters-detail-json",
+      "href": "data/shelters-detail.json",
+      "title": "داده‌ها: جزئیات پناهگاه‌ها",
+      "preview": "panahgah",
+      "kind": "json"
+    },
+    {
+      "id": "data--data-route-map-labels-json",
+      "href": "data/route-map-labels.json",
+      "title": "داده‌ها: عنوان نقشه‌ها",
+      "preview": "home",
+      "kind": "json"
+    },
+    {
+      "id": "data--data-tour-planner-peaks-json",
+      "href": "data/tour-planner-peaks.json",
+      "title": "داده‌ها: برنامه‌ریز تور",
+      "preview": "home",
+      "kind": "json"
+    }
+  ],
+  "menus": {
+    "2f273ec0afc0afb3": {
+      "id": "2f273ec0afc0afb3",
+      "title": "منو — آبشارها و رودخانه‌های ایران | سه تیغ",
+      "items": [
+        {
+          "id": "item-0",
+          "label": "صفحه اصلی",
+          "href": "index.html",
+          "depth": 0
+        },
+        {
+          "id": "item-1",
+          "label": "رشته‌کوه‌های ایران",
+          "href": "index.html#peaks",
+          "depth": 0
+        },
+        {
+          "id": "item-2",
+          "label": "البرز ◂",
+          "href": "index.html#",
+          "depth": 1
+        },
+        {
+          "id": "item-3",
+          "label": "البرز غربی",
+          "href": "alborz-gharbi.html",
+          "depth": 2
+        },
+        {
+          "id": "item-4",
+          "label": "البرز مرکزی",
+          "href": "alborz-markazi.html",
+          "depth": 2
+        },
+        {
+          "id": "item-5",
+          "label": "البرز شرقی",
+          "href": "alborz-shargi.html",
+          "depth": 2
+        },
+        {
+          "id": "item-6",
+          "label": "زاگرس ◂",
+          "href": "index.html#",
+          "depth": 1
+        },
+        {
+          "id": "item-7",
+          "label": "زاگرس شمالی",
+          "href": "zagros-shomal.html",
+          "depth": 2
+        },
+        {
+          "id": "item-8",
+          "label": "زاگرس مرکزی",
+          "href": "zagros-markazi.html",
+          "depth": 2
+        },
+        {
+          "id": "item-9",
+          "label": "زاگرس جنوبی",
+          "href": "zagros-jonoob.html",
+          "depth": 2
+        },
+        {
+          "id": "item-10",
+          "label": "کوه‌های مرکزی ایران",
+          "href": "koohaye-markazi.html",
+          "depth": 1
+        },
+        {
+          "id": "item-11",
+          "label": "کوه‌های آتشفشانی و منفرد",
+          "href": "koohaye-atashfeshani.html",
+          "depth": 1
+        },
+        {
+          "id": "item-12",
+          "label": "پناهگاه‌ها",
+          "href": "panahgah.html",
+          "depth": 0
+        },
+        {
+          "id": "item-13",
+          "label": "صخره‌نوردی",
+          "href": "sakhre-nvardi.html",
+          "depth": 0
+        },
+        {
+          "id": "item-14",
+          "label": "آبشار و رودخانه",
+          "href": "abshar-rudkhane.html",
+          "depth": 0
+        },
+        {
+          "id": "item-15",
+          "label": "وبلاگ",
+          "href": "blog.html",
+          "depth": 0
+        },
+        {
+          "id": "item-16",
+          "label": "مقالات",
+          "href": "blog.html",
+          "depth": 1
+        },
+        {
+          "id": "item-17",
+          "label": "راهنمای صعود",
+          "href": "blog-guides.html",
+          "depth": 1
+        },
+        {
+          "id": "item-18",
+          "label": "دستیار",
+          "href": "assistant.html",
+          "depth": 0
+        },
+        {
+          "id": "item-19",
+          "label": "درباره من",
+          "href": "about.html",
+          "depth": 0
+        }
+      ],
+      "pages": [
+        "abshar-rudkhane",
+        "sakhre-nvardi"
+      ]
+    },
+    "5727c1f7034c8eab": {
+      "id": "5727c1f7034c8eab",
+      "title": "منو — البرز غربی | سه تیغ",
+      "items": [
+        {
+          "id": "item-0",
+          "label": "صفحه اصلی",
+          "href": "index.html",
+          "depth": 0
+        },
+        {
+          "id": "item-1",
+          "label": "رشته‌کوه‌های ایران",
+          "href": "index.html#",
+          "depth": 0
+        },
+        {
+          "id": "item-2",
+          "label": "البرز ◂",
+          "href": "index.html#",
+          "depth": 1
+        },
+        {
+          "id": "item-3",
+          "label": "البرز غربی",
+          "href": "alborz-gharbi.html",
+          "depth": 2
+        },
+        {
+          "id": "item-4",
+          "label": "البرز مرکزی",
+          "href": "alborz-markazi.html",
+          "depth": 2
+        },
+        {
+          "id": "item-5",
+          "label": "البرز شرقی",
+          "href": "alborz-shargi.html",
+          "depth": 2
+        },
+        {
+          "id": "item-6",
+          "label": "زاگرس ◂",
+          "href": "index.html#",
+          "depth": 1
+        },
+        {
+          "id": "item-7",
+          "label": "زاگرس شمالی",
+          "href": "zagros-shomal.html",
+          "depth": 2
+        },
+        {
+          "id": "item-8",
+          "label": "زاگرس مرکزی",
+          "href": "zagros-markazi.html",
+          "depth": 2
+        },
+        {
+          "id": "item-9",
+          "label": "زاگرس جنوبی",
+          "href": "zagros-jonoob.html",
+          "depth": 2
+        },
+        {
+          "id": "item-10",
+          "label": "کوه‌های مرکزی ایران",
+          "href": "koohaye-markazi.html",
+          "depth": 1
+        },
+        {
+          "id": "item-11",
+          "label": "کوه‌های آتشفشانی و منفرد",
+          "href": "koohaye-atashfeshani.html",
+          "depth": 1
+        },
+        {
+          "id": "item-12",
+          "label": "پناهگاه‌ها",
+          "href": "panahgah.html",
+          "depth": 0
+        },
+        {
+          "id": "item-13",
+          "label": "صخره‌نوردی",
+          "href": "sakhre-nvardi.html",
+          "depth": 0
+        },
+        {
+          "id": "item-14",
+          "label": "وبلاگ",
+          "href": "blog.html",
+          "depth": 0
+        },
+        {
+          "id": "item-15",
+          "label": "مقالات",
+          "href": "blog.html",
+          "depth": 1
+        },
+        {
+          "id": "item-16",
+          "label": "راهنمای صعود",
+          "href": "blog-guides.html",
+          "depth": 1
+        },
+        {
+          "id": "item-17",
+          "label": "دستیار",
+          "href": "assistant.html",
+          "depth": 0
+        }
+      ],
+      "pages": [
+        "alborz-gharbi",
+        "alborz-markazi",
+        "alborz-shargi",
+        "koohaye-atashfeshani",
+        "koohaye-markazi",
+        "zagros-jonoob",
+        "zagros-markazi",
+        "zagros-shomal"
+      ]
+    },
+    "7e661ab3eabafb74": {
+      "id": "7e661ab3eabafb74",
+      "title": "منو — دستیار کوهنوردی | سه تیغ",
+      "items": [
+        {
+          "id": "item-0",
+          "label": "صفحه اصلی",
+          "href": "index.html",
+          "depth": 0
+        },
+        {
+          "id": "item-1",
+          "label": "رشته‌کوه‌های ایران",
+          "href": "index.html#peaks",
+          "depth": 0
+        },
+        {
+          "id": "item-2",
+          "label": "البرز ◂",
+          "href": "index.html#",
+          "depth": 1
+        },
+        {
+          "id": "item-3",
+          "label": "البرز غربی",
+          "href": "alborz-gharbi.html",
+          "depth": 2
+        },
+        {
+          "id": "item-4",
+          "label": "البرز مرکزی",
+          "href": "alborz-markazi.html",
+          "depth": 2
+        },
+        {
+          "id": "item-5",
+          "label": "البرز شرقی",
+          "href": "alborz-shargi.html",
+          "depth": 2
+        },
+        {
+          "id": "item-6",
+          "label": "زاگرس ◂",
+          "href": "index.html#",
+          "depth": 1
+        },
+        {
+          "id": "item-7",
+          "label": "زاگرس شمالی",
+          "href": "zagros-shomal.html",
+          "depth": 2
+        },
+        {
+          "id": "item-8",
+          "label": "زاگرس مرکزی",
+          "href": "zagros-markazi.html",
+          "depth": 2
+        },
+        {
+          "id": "item-9",
+          "label": "زاگرس جنوبی",
+          "href": "zagros-jonoob.html",
+          "depth": 2
+        },
+        {
+          "id": "item-10",
+          "label": "کوه‌های مرکزی ایران",
+          "href": "koohaye-markazi.html",
+          "depth": 1
+        },
+        {
+          "id": "item-11",
+          "label": "کوه‌های آتشفشانی و منفرد",
+          "href": "koohaye-atashfeshani.html",
+          "depth": 1
+        },
+        {
+          "id": "item-12",
+          "label": "پناهگاه‌ها",
+          "href": "panahgah.html",
+          "depth": 0
+        },
+        {
+          "id": "item-13",
+          "label": "صخره‌نوردی",
+          "href": "sakhre-nvardi.html",
+          "depth": 0
+        },
+        {
+          "id": "item-14",
+          "label": "وبلاگ",
+          "href": "blog.html",
+          "depth": 0
+        },
+        {
+          "id": "item-15",
+          "label": "مقالات",
+          "href": "blog.html",
+          "depth": 1
+        },
+        {
+          "id": "item-16",
+          "label": "راهنمای صعود",
+          "href": "blog-guides.html",
+          "depth": 1
+        },
+        {
+          "id": "item-17",
+          "label": "دستیار",
+          "href": "assistant.html",
+          "depth": 0
+        },
+        {
+          "id": "item-18",
+          "label": "درباره من",
+          "href": "about.html",
+          "depth": 0
+        }
+      ],
+      "pages": [
+        "assistant",
+        "blog-guides",
+        "blog"
+      ]
+    },
+    "ebf740b3ceb9194d": {
+      "id": "ebf740b3ceb9194d",
+      "title": "فوتر — دستیار کوهنوردی | سه تیغ",
+      "items": [
+        {
+          "id": "item-0",
+          "label": "قله‌ها",
+          "href": "index.html#peaks",
+          "depth": 0
+        },
+        {
+          "id": "item-1",
+          "label": "وبلاگ",
+          "href": "blog.html",
+          "depth": 0
+        },
+        {
+          "id": "item-2",
+          "label": "درباره من",
+          "href": "about.html",
+          "depth": 0
+        }
+      ],
+      "pages": [
+        "assistant",
+        "blog-damavand-guide",
+        "blog-guides",
+        "blog",
+        "home"
+      ]
+    },
+    "d53023f3513aa186": {
+      "id": "d53023f3513aa186",
+      "title": "منو — راهنمای کامل صعود دماوند | سه تیغ",
+      "items": [
+        {
+          "id": "item-0",
+          "label": "صفحه اصلی",
+          "href": "index.html",
+          "depth": 0
+        },
+        {
+          "id": "item-1",
+          "label": "پناهگاه‌ها",
+          "href": "panahgah.html",
+          "depth": 0
+        },
+        {
+          "id": "item-2",
+          "label": "صخره‌نوردی",
+          "href": "sakhre-nvardi.html",
+          "depth": 0
+        },
+        {
+          "id": "item-3",
+          "label": "وبلاگ",
+          "href": "blog.html",
+          "depth": 0
+        },
+        {
+          "id": "item-4",
+          "label": "مقالات",
+          "href": "blog.html",
+          "depth": 1
+        },
+        {
+          "id": "item-5",
+          "label": "راهنمای صعود",
+          "href": "blog-guides.html",
+          "depth": 1
+        },
+        {
+          "id": "item-6",
+          "label": "دستیار",
+          "href": "assistant.html",
+          "depth": 0
+        }
+      ],
+      "pages": [
+        "blog-damavand-guide",
+        "blog--blog-dena-guide",
+        "blog--blog-hezar-guide",
+        "blog--blog-sun-uv-altitude",
+        "blog--blog-tochal-guide",
+        "blog--blog-two-day-ascent-plan",
+        "blog--blog-zardkooh-guide"
+      ]
+    },
+    "b2db9ba0663fec81": {
+      "id": "b2db9ba0663fec81",
+      "title": "منو — سه تیغ | راهنمای جامع کوهنوردی ایران",
+      "items": [
+        {
+          "id": "item-0",
+          "label": "صفحه اصلی",
+          "href": "index.html#home",
+          "depth": 0
+        },
+        {
+          "id": "item-1",
+          "label": "رشته‌کوه‌های ایران",
+          "href": "index.html#peaks",
+          "depth": 0
+        },
+        {
+          "id": "item-2",
+          "label": "البرز ◂",
+          "href": "index.html#",
+          "depth": 1
+        },
+        {
+          "id": "item-3",
+          "label": "البرز غربی",
+          "href": "alborz-gharbi.html",
+          "depth": 2
+        },
+        {
+          "id": "item-4",
+          "label": "البرز مرکزی",
+          "href": "alborz-markazi.html",
+          "depth": 2
+        },
+        {
+          "id": "item-5",
+          "label": "البرز شرقی",
+          "href": "alborz-shargi.html",
+          "depth": 2
+        },
+        {
+          "id": "item-6",
+          "label": "زاگرس ◂",
+          "href": "index.html#",
+          "depth": 1
+        },
+        {
+          "id": "item-7",
+          "label": "زاگرس شمالی",
+          "href": "zagros-shomal.html",
+          "depth": 2
+        },
+        {
+          "id": "item-8",
+          "label": "زاگرس مرکزی",
+          "href": "zagros-markazi.html",
+          "depth": 2
+        },
+        {
+          "id": "item-9",
+          "label": "زاگرس جنوبی",
+          "href": "zagros-jonoob.html",
+          "depth": 2
+        },
+        {
+          "id": "item-10",
+          "label": "کوه‌های مرکزی ایران",
+          "href": "koohaye-markazi.html",
+          "depth": 1
+        },
+        {
+          "id": "item-11",
+          "label": "کوه‌های آتشفشانی و منفرد",
+          "href": "koohaye-atashfeshani.html",
+          "depth": 1
+        },
+        {
+          "id": "item-12",
+          "label": "پناهگاه‌ها",
+          "href": "panahgah.html",
+          "depth": 0
+        },
+        {
+          "id": "item-13",
+          "label": "صخره‌نوردی",
+          "href": "sakhre-nvardi.html",
+          "depth": 0
+        },
+        {
+          "id": "item-14",
+          "label": "آبشار و رودخانه",
+          "href": "abshar-rudkhane.html",
+          "depth": 0
+        },
+        {
+          "id": "item-15",
+          "label": "وبلاگ",
+          "href": "blog.html",
+          "depth": 0
+        },
+        {
+          "id": "item-16",
+          "label": "مقالات",
+          "href": "blog.html",
+          "depth": 1
+        },
+        {
+          "id": "item-17",
+          "label": "راهنمای صعود",
+          "href": "blog-guides.html",
+          "depth": 1
+        },
+        {
+          "id": "item-18",
+          "label": "دستیار",
+          "href": "assistant.html",
+          "depth": 0
+        },
+        {
+          "id": "item-19",
+          "label": "درباره من",
+          "href": "about.html",
+          "depth": 0
+        }
+      ],
+      "pages": [
+        "home"
+      ]
+    },
+    "2fdd132b00ac01d8": {
+      "id": "2fdd132b00ac01d8",
+      "title": "منو — پناهگاه‌های کوهستان | سه تیغ",
+      "items": [
+        {
+          "id": "item-0",
+          "label": "صفحه اصلی",
+          "href": "index.html",
+          "depth": 0
+        },
+        {
+          "id": "item-1",
+          "label": "رشته‌کوه‌های ایران",
+          "href": "index.html#",
+          "depth": 0
+        },
+        {
+          "id": "item-2",
+          "label": "البرز ◂",
+          "href": "index.html#",
+          "depth": 1
+        },
+        {
+          "id": "item-3",
+          "label": "البرز غربی",
+          "href": "alborz-gharbi.html",
+          "depth": 2
+        },
+        {
+          "id": "item-4",
+          "label": "البرز مرکزی",
+          "href": "alborz-markazi.html",
+          "depth": 2
+        },
+        {
+          "id": "item-5",
+          "label": "البرز شرقی",
+          "href": "alborz-shargi.html",
+          "depth": 2
+        },
+        {
+          "id": "item-6",
+          "label": "زاگرس ◂",
+          "href": "index.html#",
+          "depth": 1
+        },
+        {
+          "id": "item-7",
+          "label": "زاگرس شمالی",
+          "href": "zagros-shomal.html",
+          "depth": 2
+        },
+        {
+          "id": "item-8",
+          "label": "زاگرس مرکزی",
+          "href": "zagros-markazi.html",
+          "depth": 2
+        },
+        {
+          "id": "item-9",
+          "label": "زاگرس جنوبی",
+          "href": "zagros-jonoob.html",
+          "depth": 2
+        },
+        {
+          "id": "item-10",
+          "label": "کوه‌های مرکزی ایران",
+          "href": "koohaye-markazi.html",
+          "depth": 1
+        },
+        {
+          "id": "item-11",
+          "label": "کوه‌های آتشفشانی و منفرد",
+          "href": "koohaye-atashfeshani.html",
+          "depth": 1
+        },
+        {
+          "id": "item-12",
+          "label": "پناهگاه‌ها",
+          "href": "panahgah.html",
+          "depth": 0
+        },
+        {
+          "id": "item-13",
+          "label": "صخره‌نوردی",
+          "href": "sakhre-nvardi.html",
+          "depth": 0
+        },
+        {
+          "id": "item-14",
+          "label": "آبشار و رودخانه",
+          "href": "abshar-rudkhane.html",
+          "depth": 0
+        },
+        {
+          "id": "item-15",
+          "label": "وبلاگ",
+          "href": "blog.html",
+          "depth": 0
+        },
+        {
+          "id": "item-16",
+          "label": "مقالات",
+          "href": "blog.html",
+          "depth": 1
+        },
+        {
+          "id": "item-17",
+          "label": "راهنمای صعود",
+          "href": "blog-guides.html",
+          "depth": 1
+        },
+        {
+          "id": "item-18",
+          "label": "دستیار",
+          "href": "assistant.html",
+          "depth": 0
+        },
+        {
+          "id": "item-19",
+          "label": "درباره من",
+          "href": "about.html",
+          "depth": 0
+        }
+      ],
+      "pages": [
+        "panahgah"
+      ]
+    },
+    "afb75896de871c3d": {
+      "id": "afb75896de871c3d",
+      "title": "منو — آکلیماتاسیون — قانون «برو بالا، پایین بخواب» | سه تیغ",
+      "items": [
+        {
+          "id": "item-0",
+          "label": "صفحه اصلی",
+          "href": "index.html",
+          "depth": 0
+        },
+        {
+          "id": "item-1",
+          "label": "وبلاگ",
+          "href": "blog.html",
+          "depth": 0
+        },
+        {
+          "id": "item-2",
+          "label": "مقالات",
+          "href": "blog.html",
+          "depth": 1
+        },
+        {
+          "id": "item-3",
+          "label": "راهنمای صعود",
+          "href": "blog-guides.html",
+          "depth": 1
+        }
+      ],
+      "pages": [
+        "blog--blog-acclimatization",
+        "blog--blog-leave-no-trace-global",
+        "blog--blog-ten-essentials-global"
+      ]
+    },
+    "bf7c6b729d1c49e0": {
+      "id": "bf7c6b729d1c49e0",
+      "title": "فوتر — آکلیماتاسیون — قانون «برو بالا، پایین بخواب» | سه تیغ",
+      "items": [
+        {
+          "id": "item-0",
+          "label": "قله‌ها",
+          "href": "blog/index.html#peaks",
+          "depth": 0
+        },
+        {
+          "id": "item-1",
+          "label": "وبلاگ",
+          "href": "blog/blog.html",
+          "depth": 0
+        },
+        {
+          "id": "item-2",
+          "label": "درباره من",
+          "href": "blog/about.html",
+          "depth": 0
+        }
+      ],
+      "pages": [
+        "blog--blog-acclimatization",
+        "blog--blog-alamkooh-intro",
+        "blog--blog-altitude-sickness",
+        "blog--blog-beginner-peaks",
+        "blog--blog-dena-guide",
+        "blog--blog-eshterankoh-guide",
+        "blog--blog-flora",
+        "blog--blog-hezar-guide",
+        "blog--blog-hydration-high-altitude",
+        "blog--blog-knots-guide",
+        "blog--blog-layering-system",
+        "blog--blog-leave-no-trace-global",
+        "blog--blog-navigation",
+        "blog--blog-pre-ascent-checklist",
+        "blog--blog-sabalan",
+        "blog--blog-sahand-guide",
+        "blog--blog-shirkooh-guide",
+        "blog--blog-sun-uv-altitude",
+        "blog--blog-ten-essentials-global",
+        "blog--blog-thunderstorm-safety",
+        "blog--blog-tochal-guide",
+        "blog--blog-two-day-ascent-plan",
+        "blog--blog-weather-check",
+        "blog--blog-winter-gear",
+        "blog--blog-zardkooh-guide"
+      ]
+    },
+    "31b284c6b02b344b": {
+      "id": "31b284c6b02b344b",
+      "title": "منو — علم‌کوه — دیواره‌ای که کوهنوردان حرفه‌ای را می‌خواند | سه تیغ",
+      "items": [
+        {
+          "id": "item-0",
+          "label": "صفحه اصلی",
+          "href": "index.html",
+          "depth": 0
+        },
+        {
+          "id": "item-1",
+          "label": "پناهگاه‌ها",
+          "href": "panahgah.html",
+          "depth": 0
+        },
+        {
+          "id": "item-2",
+          "label": "صخره‌نوردی",
+          "href": "sakhre-nvardi.html",
+          "depth": 0
+        },
+        {
+          "id": "item-3",
+          "label": "وبلاگ",
+          "href": "blog.html",
+          "depth": 0
+        },
+        {
+          "id": "item-4",
+          "label": "دستیار",
+          "href": "assistant.html",
+          "depth": 0
+        }
+      ],
+      "pages": [
+        "blog--blog-alamkooh-intro",
+        "blog--blog-hydration-high-altitude",
+        "blog--blog-knots-guide",
+        "blog--blog-layering-system",
+        "blog--blog-pre-ascent-checklist",
+        "blog--blog-thunderstorm-safety",
+        "blog--blog-weather-check"
+      ]
+    },
+    "e6c64e3faa37658b": {
+      "id": "e6c64e3faa37658b",
+      "title": "منو — ارتفاع‌زدگی چیست و چطور از آن جلوگیری کنیم | سه تیغ",
+      "items": [
+        {
+          "id": "item-0",
+          "label": "صفحه اصلی",
+          "href": "index.html",
+          "depth": 0
+        },
+        {
+          "id": "item-1",
+          "label": "رشته‌کوه‌های ایران",
+          "href": "index.html#peaks",
+          "depth": 0
+        },
+        {
+          "id": "item-2",
+          "label": "البرز ◂",
+          "href": "blog/index.html#",
+          "depth": 1
+        },
+        {
+          "id": "item-3",
+          "label": "البرز غربی",
+          "href": "alborz-gharbi.html",
+          "depth": 2
+        },
+        {
+          "id": "item-4",
+          "label": "البرز مرکزی",
+          "href": "alborz-markazi.html",
+          "depth": 2
+        },
+        {
+          "id": "item-5",
+          "label": "البرز شرقی",
+          "href": "alborz-shargi.html",
+          "depth": 2
+        },
+        {
+          "id": "item-6",
+          "label": "زاگرس ◂",
+          "href": "blog/index.html#",
+          "depth": 1
+        },
+        {
+          "id": "item-7",
+          "label": "زاگرس شمالی",
+          "href": "blog/index.html#",
+          "depth": 2
+        },
+        {
+          "id": "item-8",
+          "label": "زاگرس مرکزی",
+          "href": "blog/index.html#",
+          "depth": 2
+        },
+        {
+          "id": "item-9",
+          "label": "زاگرس جنوبی",
+          "href": "blog/index.html#",
+          "depth": 2
+        },
+        {
+          "id": "item-10",
+          "label": "کوه‌های مرکزی ایران",
+          "href": "blog/index.html#",
+          "depth": 1
+        },
+        {
+          "id": "item-11",
+          "label": "کوه‌های آتشفشانی و منفرد",
+          "href": "blog/index.html#",
+          "depth": 1
+        },
+        {
+          "id": "item-12",
+          "label": "پناهگاه‌ها",
+          "href": "panahgah.html",
+          "depth": 0
+        },
+        {
+          "id": "item-13",
+          "label": "صخره‌نوردی",
+          "href": "sakhre-nvardi.html",
+          "depth": 0
+        },
+        {
+          "id": "item-14",
+          "label": "وبلاگ",
+          "href": "blog.html",
+          "depth": 0
+        },
+        {
+          "id": "item-15",
+          "label": "دستیار",
+          "href": "assistant.html",
+          "depth": 0
+        }
+      ],
+      "pages": [
+        "blog--blog-altitude-sickness",
+        "blog--blog-flora",
+        "blog--blog-navigation",
+        "blog--blog-sabalan",
+        "blog--blog-winter-gear"
+      ]
+    },
+    "3f47fb0a05787cdf": {
+      "id": "3f47fb0a05787cdf",
+      "title": "منو — ۵ قله مناسب برای شروع کوهنوردی جدی | سه تیغ",
+      "items": [
+        {
+          "id": "item-0",
+          "label": "صفحه اصلی",
+          "href": "index.html",
+          "depth": 0
+        },
+        {
+          "id": "item-1",
+          "label": "رشته‌کوه‌های ایران",
+          "href": "index.html#peaks",
+          "depth": 0
+        },
+        {
+          "id": "item-2",
+          "label": "البرز ◂",
+          "href": "blog/index.html#",
+          "depth": 1
+        },
+        {
+          "id": "item-3",
+          "label": "البرز غربی",
+          "href": "alborz-gharbi.html",
+          "depth": 2
+        },
+        {
+          "id": "item-4",
+          "label": "البرز مرکزی",
+          "href": "alborz-markazi.html",
+          "depth": 2
+        },
+        {
+          "id": "item-5",
+          "label": "البرز شرقی",
+          "href": "alborz-shargi.html",
+          "depth": 2
+        },
+        {
+          "id": "item-6",
+          "label": "کوه‌های مرکزی ایران",
+          "href": "koohaye-markazi.html",
+          "depth": 1
+        },
+        {
+          "id": "item-7",
+          "label": "پناهگاه‌ها",
+          "href": "panahgah.html",
+          "depth": 0
+        },
+        {
+          "id": "item-8",
+          "label": "صخره‌نوردی",
+          "href": "sakhre-nvardi.html",
+          "depth": 0
+        },
+        {
+          "id": "item-9",
+          "label": "وبلاگ",
+          "href": "blog.html",
+          "depth": 0
+        },
+        {
+          "id": "item-10",
+          "label": "دستیار",
+          "href": "assistant.html",
+          "depth": 0
+        }
+      ],
+      "pages": [
+        "blog--blog-beginner-peaks"
+      ]
+    },
+    "9cb450fee563270a": {
+      "id": "9cb450fee563270a",
+      "title": "منو — راهنمای صعود اشترانکوه — کوه شترپشت لرستان | سه تیغ",
+      "items": [
+        {
+          "id": "item-0",
+          "label": "صفحه اصلی",
+          "href": "index.html",
+          "depth": 0
+        },
+        {
+          "id": "item-1",
+          "label": "پناهگاه‌ها",
+          "href": "panahgah.html",
+          "depth": 0
+        },
+        {
+          "id": "item-2",
+          "label": "راهنمای صعود",
+          "href": "blog-guides.html",
+          "depth": 0
+        },
+        {
+          "id": "item-3",
+          "label": "مقالات",
+          "href": "blog.html",
+          "depth": 1
+        },
+        {
+          "id": "item-4",
+          "label": "راهنمای صعود",
+          "href": "blog-guides.html",
+          "depth": 1
+        }
+      ],
+      "pages": [
+        "blog--blog-eshterankoh-guide",
+        "blog--blog-sahand-guide",
+        "blog--blog-shirkooh-guide"
+      ]
+    },
+    "b95389c969394112": {
+      "id": "b95389c969394112",
+      "title": "منو — آق‌داغ خلخال | سه تیغ",
+      "items": [
+        {
+          "id": "item-0",
+          "label": "صفحه اصلی",
+          "href": "peaks/index.html",
+          "depth": 0
+        },
+        {
+          "id": "item-1",
+          "label": "رشته‌کوه‌های ایران",
+          "href": "peaks/index.html#peaks",
+          "depth": 0
+        },
+        {
+          "id": "item-2",
+          "label": "البرز ◂",
+          "href": "peaks/index.html#",
+          "depth": 1
+        },
+        {
+          "id": "item-3",
+          "label": "البرز غربی",
+          "href": "peaks/alborz-gharbi.html",
+          "depth": 2
+        },
+        {
+          "id": "item-4",
+          "label": "البرز مرکزی",
+          "href": "peaks/alborz-markazi.html",
+          "depth": 2
+        },
+        {
+          "id": "item-5",
+          "label": "البرز شرقی",
+          "href": "peaks/alborz-shargi.html",
+          "depth": 2
+        },
+        {
+          "id": "item-6",
+          "label": "زاگرس ◂",
+          "href": "peaks/index.html#",
+          "depth": 1
+        },
+        {
+          "id": "item-7",
+          "label": "زاگرس شمالی",
+          "href": "peaks/zagros-shomal.html",
+          "depth": 2
+        },
+        {
+          "id": "item-8",
+          "label": "زاگرس مرکزی",
+          "href": "peaks/zagros-markazi.html",
+          "depth": 2
+        },
+        {
+          "id": "item-9",
+          "label": "زاگرس جنوبی",
+          "href": "peaks/zagros-jonoob.html",
+          "depth": 2
+        },
+        {
+          "id": "item-10",
+          "label": "کوه‌های مرکزی ایران",
+          "href": "peaks/koohaye-markazi.html",
+          "depth": 1
+        },
+        {
+          "id": "item-11",
+          "label": "کوه‌های آتشفشانی و منفرد",
+          "href": "peaks/koohaye-atashfeshani.html",
+          "depth": 1
+        },
+        {
+          "id": "item-12",
+          "label": "پناهگاه‌ها",
+          "href": "peaks/panahgah.html",
+          "depth": 0
+        },
+        {
+          "id": "item-13",
+          "label": "صخره‌نوردی",
+          "href": "peaks/sakhre-nvardi.html",
+          "depth": 0
+        },
+        {
+          "id": "item-14",
+          "label": "آبشار و رودخانه",
+          "href": "peaks/abshar-rudkhane.html",
+          "depth": 0
+        },
+        {
+          "id": "item-15",
+          "label": "وبلاگ",
+          "href": "peaks/blog.html",
+          "depth": 0
+        },
+        {
+          "id": "item-16",
+          "label": "مقالات",
+          "href": "peaks/blog.html",
+          "depth": 1
+        },
+        {
+          "id": "item-17",
+          "label": "راهنمای صعود",
+          "href": "peaks/blog-guides.html",
+          "depth": 1
+        },
+        {
+          "id": "item-18",
+          "label": "دستیار",
+          "href": "peaks/assistant.html",
+          "depth": 0
+        },
+        {
+          "id": "item-19",
+          "label": "درباره من",
+          "href": "peaks/about.html",
+          "depth": 0
+        }
+      ],
+      "pages": [
+        "peaks--aghdagh-khalkhal",
+        "peaks--alamkooh",
+        "peaks--alvand",
+        "peaks--asmankooh",
+        "peaks--atashkooh",
+        "peaks--azadkooh",
+        "peaks--barfanbar",
+        "peaks--barm-firouz",
+        "peaks--bazman",
+        "peaks--beheshtabad",
+        "peaks--boghroudagh",
+        "peaks--bozghush",
+        "peaks--chalchali",
+        "peaks--chelcheragh",
+        "peaks--cheshme-shahi",
+        "peaks--dalab",
+        "peaks--damavand",
+        "peaks--darfak",
+        "peaks--dena-south",
+        "peaks--dena",
+        "peaks--dobarar",
+        "peaks--eshterankoh",
+        "peaks--espidkamar",
+        "peaks--espinas",
+        "peaks--gelak",
+        "peaks--gelidagh",
+        "peaks--giroft-heights",
+        "peaks--hezar",
+        "peaks--jahanama",
+        "peaks--janeston",
+        "peaks--joupar",
+        "peaks--kahar",
+        "peaks--karkas",
+        "peaks--kebirkuh",
+        "peaks--khaleno",
+        "peaks--kharsan",
+        "peaks--khashchal",
+        "peaks--khoshyeilagh",
+        "peaks--kolakchal",
+        "peaks--kolonbastak",
+        "peaks--lalehzar",
+        "peaks--louvarak",
+        "peaks--mehrchal",
+        "peaks--mishodagh",
+        "peaks--naz",
+        "peaks--nizva",
+        "peaks--pahnehhassar",
+        "peaks--palangchal",
+        "peaks--palungarden",
+        "peaks--paraw",
+        "peaks--pirgardkooh",
+        "peaks--pirzan-kolum",
+        "peaks--poolvar",
+        "peaks--qalat",
+        "peaks--qoshadagh",
+        "peaks--rizan",
+        "peaks--sabalan",
+        "peaks--safinkooh",
+        "peaks--sahand",
+        "peaks--sakhvid",
+        "peaks--samamos",
+        "peaks--sarchal",
+        "peaks--sarlet",
+        "peaks--shahmoallem",
+        "peaks--shaho",
+        "peaks--shahvar",
+        "peaks--shirkoh",
+        "peaks--siah-sang",
+        "peaks--sialan",
+        "peaks--soutak",
+        "peaks--taftan",
+        "peaks--takht-soleiman",
+        "peaks--tochal",
+        "peaks--varjin",
+        "peaks--yakhchal",
+        "peaks--zardkooh"
+      ]
+    },
+    "30934fe294e98971": {
+      "id": "30934fe294e98971",
+      "title": "منو — آق‌داغ خلخال | سه تیغ",
+      "items": [
+        {
+          "id": "item-0",
+          "label": "صفحه اصلی",
+          "href": "peaks/index.html",
+          "depth": 0
+        },
+        {
+          "id": "item-1",
+          "label": "قله‌ها",
+          "href": "peaks/index.html#peaks",
+          "depth": 0
+        },
+        {
+          "id": "item-2",
+          "label": "مسیرها",
+          "href": "peaks/index.html#routes",
+          "depth": 0
+        },
+        {
+          "id": "item-3",
+          "label": "تماس با ما",
+          "href": "peaks/index.html#contact",
+          "depth": 0
+        }
+      ],
+      "pages": [
+        "peaks--aghdagh-khalkhal",
+        "peaks--alamkooh",
+        "peaks--alvand",
+        "peaks--asmankooh",
+        "peaks--atashkooh",
+        "peaks--azadkooh",
+        "peaks--barfanbar",
+        "peaks--barm-firouz",
+        "peaks--bazman",
+        "peaks--beheshtabad",
+        "peaks--boghroudagh",
+        "peaks--bozghush",
+        "peaks--chalchali",
+        "peaks--chelcheragh",
+        "peaks--cheshme-shahi",
+        "peaks--dalab",
+        "peaks--damavand",
+        "peaks--darfak",
+        "peaks--dena-south",
+        "peaks--dena",
+        "peaks--dobarar",
+        "peaks--eshterankoh",
+        "peaks--espidkamar",
+        "peaks--espinas",
+        "peaks--gelak",
+        "peaks--gelidagh",
+        "peaks--giroft-heights",
+        "peaks--hezar",
+        "peaks--jahanama",
+        "peaks--janeston",
+        "peaks--joupar",
+        "peaks--kahar",
+        "peaks--karkas",
+        "peaks--kebirkuh",
+        "peaks--khaleno",
+        "peaks--kharsan",
+        "peaks--khashchal",
+        "peaks--khoshyeilagh",
+        "peaks--kolakchal",
+        "peaks--kolonbastak",
+        "peaks--lalehzar",
+        "peaks--louvarak",
+        "peaks--mehrchal",
+        "peaks--mishodagh",
+        "peaks--naz",
+        "peaks--nizva",
+        "peaks--pahnehhassar",
+        "peaks--palangchal",
+        "peaks--palungarden",
+        "peaks--paraw",
+        "peaks--pirgardkooh",
+        "peaks--pirzan-kolum",
+        "peaks--poolvar",
+        "peaks--qalat",
+        "peaks--qoshadagh",
+        "peaks--rizan",
+        "peaks--sabalan",
+        "peaks--safinkooh",
+        "peaks--sahand",
+        "peaks--sakhvid",
+        "peaks--samamos",
+        "peaks--sarchal",
+        "peaks--sarlet",
+        "peaks--shahmoallem",
+        "peaks--shaho",
+        "peaks--shahvar",
+        "peaks--shirkoh",
+        "peaks--siah-sang",
+        "peaks--sialan",
+        "peaks--soutak",
+        "peaks--taftan",
+        "peaks--takht-soleiman",
+        "peaks--tochal",
+        "peaks--varjin",
+        "peaks--yakhchal",
+        "peaks--zardkooh"
+      ]
+    }
+  },
+  "navs": {
+    "about": [],
+    "abshar-rudkhane": [
+      {
+        "index": 0,
+        "group": "2f273ec0afc0afb3"
+      }
+    ],
+    "alborz-gharbi": [
+      {
+        "index": 0,
+        "group": "5727c1f7034c8eab"
+      }
+    ],
+    "alborz-markazi": [
+      {
+        "index": 0,
+        "group": "5727c1f7034c8eab"
+      }
+    ],
+    "alborz-shargi": [
+      {
+        "index": 0,
+        "group": "5727c1f7034c8eab"
+      }
+    ],
+    "assistant": [
+      {
+        "index": 0,
+        "group": "7e661ab3eabafb74"
+      },
+      {
+        "index": 1,
+        "group": "ebf740b3ceb9194d"
+      }
+    ],
+    "blog-damavand-guide": [
+      {
+        "index": 0,
+        "group": "d53023f3513aa186"
+      },
+      {
+        "index": 1,
+        "group": "ebf740b3ceb9194d"
+      }
+    ],
+    "blog-guides": [
+      {
+        "index": 0,
+        "group": "7e661ab3eabafb74"
+      },
+      {
+        "index": 1,
+        "group": "ebf740b3ceb9194d"
+      }
+    ],
+    "blog": [
+      {
+        "index": 0,
+        "group": "7e661ab3eabafb74"
+      },
+      {
+        "index": 1,
+        "group": "ebf740b3ceb9194d"
+      }
+    ],
+    "home": [
+      {
+        "index": 0,
+        "group": "b2db9ba0663fec81"
+      },
+      {
+        "index": 1,
+        "group": "ebf740b3ceb9194d"
+      }
+    ],
+    "koohaye-atashfeshani": [
+      {
+        "index": 0,
+        "group": "5727c1f7034c8eab"
+      }
+    ],
+    "koohaye-markazi": [
+      {
+        "index": 0,
+        "group": "5727c1f7034c8eab"
+      }
+    ],
+    "panahgah": [
+      {
+        "index": 0,
+        "group": "2fdd132b00ac01d8"
+      }
+    ],
+    "sakhre-nvardi": [
+      {
+        "index": 0,
+        "group": "2f273ec0afc0afb3"
+      }
+    ],
+    "zagros-jonoob": [
+      {
+        "index": 0,
+        "group": "5727c1f7034c8eab"
+      }
+    ],
+    "zagros-markazi": [
+      {
+        "index": 0,
+        "group": "5727c1f7034c8eab"
+      }
+    ],
+    "zagros-shomal": [
+      {
+        "index": 0,
+        "group": "5727c1f7034c8eab"
+      }
+    ],
+    "blog--blog-acclimatization": [
+      {
+        "index": 0,
+        "group": "afb75896de871c3d"
+      },
+      {
+        "index": 1,
+        "group": "bf7c6b729d1c49e0"
+      }
+    ],
+    "blog--blog-alamkooh-intro": [
+      {
+        "index": 0,
+        "group": "31b284c6b02b344b"
+      },
+      {
+        "index": 1,
+        "group": "bf7c6b729d1c49e0"
+      }
+    ],
+    "blog--blog-altitude-sickness": [
+      {
+        "index": 0,
+        "group": "e6c64e3faa37658b"
+      },
+      {
+        "index": 1,
+        "group": "bf7c6b729d1c49e0"
+      }
+    ],
+    "blog--blog-beginner-peaks": [
+      {
+        "index": 0,
+        "group": "3f47fb0a05787cdf"
+      },
+      {
+        "index": 1,
+        "group": "bf7c6b729d1c49e0"
+      }
+    ],
+    "blog--blog-dena-guide": [
+      {
+        "index": 0,
+        "group": "d53023f3513aa186"
+      },
+      {
+        "index": 1,
+        "group": "bf7c6b729d1c49e0"
+      }
+    ],
+    "blog--blog-eshterankoh-guide": [
+      {
+        "index": 0,
+        "group": "9cb450fee563270a"
+      },
+      {
+        "index": 1,
+        "group": "bf7c6b729d1c49e0"
+      }
+    ],
+    "blog--blog-flora": [
+      {
+        "index": 0,
+        "group": "e6c64e3faa37658b"
+      },
+      {
+        "index": 1,
+        "group": "bf7c6b729d1c49e0"
+      }
+    ],
+    "blog--blog-hezar-guide": [
+      {
+        "index": 0,
+        "group": "d53023f3513aa186"
+      },
+      {
+        "index": 1,
+        "group": "bf7c6b729d1c49e0"
+      }
+    ],
+    "blog--blog-hydration-high-altitude": [
+      {
+        "index": 0,
+        "group": "31b284c6b02b344b"
+      },
+      {
+        "index": 1,
+        "group": "bf7c6b729d1c49e0"
+      }
+    ],
+    "blog--blog-knots-guide": [
+      {
+        "index": 0,
+        "group": "31b284c6b02b344b"
+      },
+      {
+        "index": 1,
+        "group": "bf7c6b729d1c49e0"
+      }
+    ],
+    "blog--blog-layering-system": [
+      {
+        "index": 0,
+        "group": "31b284c6b02b344b"
+      },
+      {
+        "index": 1,
+        "group": "bf7c6b729d1c49e0"
+      }
+    ],
+    "blog--blog-leave-no-trace-global": [
+      {
+        "index": 0,
+        "group": "afb75896de871c3d"
+      },
+      {
+        "index": 1,
+        "group": "bf7c6b729d1c49e0"
+      }
+    ],
+    "blog--blog-navigation": [
+      {
+        "index": 0,
+        "group": "e6c64e3faa37658b"
+      },
+      {
+        "index": 1,
+        "group": "bf7c6b729d1c49e0"
+      }
+    ],
+    "blog--blog-pre-ascent-checklist": [
+      {
+        "index": 0,
+        "group": "31b284c6b02b344b"
+      },
+      {
+        "index": 1,
+        "group": "bf7c6b729d1c49e0"
+      }
+    ],
+    "blog--blog-sabalan": [
+      {
+        "index": 0,
+        "group": "e6c64e3faa37658b"
+      },
+      {
+        "index": 1,
+        "group": "bf7c6b729d1c49e0"
+      }
+    ],
+    "blog--blog-sahand-guide": [
+      {
+        "index": 0,
+        "group": "9cb450fee563270a"
+      },
+      {
+        "index": 1,
+        "group": "bf7c6b729d1c49e0"
+      }
+    ],
+    "blog--blog-shirkooh-guide": [
+      {
+        "index": 0,
+        "group": "9cb450fee563270a"
+      },
+      {
+        "index": 1,
+        "group": "bf7c6b729d1c49e0"
+      }
+    ],
+    "blog--blog-sun-uv-altitude": [
+      {
+        "index": 0,
+        "group": "d53023f3513aa186"
+      },
+      {
+        "index": 1,
+        "group": "bf7c6b729d1c49e0"
+      }
+    ],
+    "blog--blog-ten-essentials-global": [
+      {
+        "index": 0,
+        "group": "afb75896de871c3d"
+      },
+      {
+        "index": 1,
+        "group": "bf7c6b729d1c49e0"
+      }
+    ],
+    "blog--blog-thunderstorm-safety": [
+      {
+        "index": 0,
+        "group": "31b284c6b02b344b"
+      },
+      {
+        "index": 1,
+        "group": "bf7c6b729d1c49e0"
+      }
+    ],
+    "blog--blog-tochal-guide": [
+      {
+        "index": 0,
+        "group": "d53023f3513aa186"
+      },
+      {
+        "index": 1,
+        "group": "bf7c6b729d1c49e0"
+      }
+    ],
+    "blog--blog-two-day-ascent-plan": [
+      {
+        "index": 0,
+        "group": "d53023f3513aa186"
+      },
+      {
+        "index": 1,
+        "group": "bf7c6b729d1c49e0"
+      }
+    ],
+    "blog--blog-weather-check": [
+      {
+        "index": 0,
+        "group": "31b284c6b02b344b"
+      },
+      {
+        "index": 1,
+        "group": "bf7c6b729d1c49e0"
+      }
+    ],
+    "blog--blog-winter-gear": [
+      {
+        "index": 0,
+        "group": "e6c64e3faa37658b"
+      },
+      {
+        "index": 1,
+        "group": "bf7c6b729d1c49e0"
+      }
+    ],
+    "blog--blog-zardkooh-guide": [
+      {
+        "index": 0,
+        "group": "d53023f3513aa186"
+      },
+      {
+        "index": 1,
+        "group": "bf7c6b729d1c49e0"
+      }
+    ],
+    "peaks--aghdagh-khalkhal": [
+      {
+        "index": 0,
+        "group": "b95389c969394112"
+      },
+      {
+        "index": 1,
+        "group": "30934fe294e98971"
+      }
+    ],
+    "peaks--alamkooh": [
+      {
+        "index": 0,
+        "group": "b95389c969394112"
+      },
+      {
+        "index": 1,
+        "group": "30934fe294e98971"
+      }
+    ],
+    "peaks--alvand": [
+      {
+        "index": 0,
+        "group": "b95389c969394112"
+      },
+      {
+        "index": 1,
+        "group": "30934fe294e98971"
+      }
+    ],
+    "peaks--asmankooh": [
+      {
+        "index": 0,
+        "group": "b95389c969394112"
+      },
+      {
+        "index": 1,
+        "group": "30934fe294e98971"
+      }
+    ],
+    "peaks--atashkooh": [
+      {
+        "index": 0,
+        "group": "b95389c969394112"
+      },
+      {
+        "index": 1,
+        "group": "30934fe294e98971"
+      }
+    ],
+    "peaks--azadkooh": [
+      {
+        "index": 0,
+        "group": "b95389c969394112"
+      },
+      {
+        "index": 1,
+        "group": "30934fe294e98971"
+      }
+    ],
+    "peaks--barfanbar": [
+      {
+        "index": 0,
+        "group": "b95389c969394112"
+      },
+      {
+        "index": 1,
+        "group": "30934fe294e98971"
+      }
+    ],
+    "peaks--barm-firouz": [
+      {
+        "index": 0,
+        "group": "b95389c969394112"
+      },
+      {
+        "index": 1,
+        "group": "30934fe294e98971"
+      }
+    ],
+    "peaks--bazman": [
+      {
+        "index": 0,
+        "group": "b95389c969394112"
+      },
+      {
+        "index": 1,
+        "group": "30934fe294e98971"
+      }
+    ],
+    "peaks--beheshtabad": [
+      {
+        "index": 0,
+        "group": "b95389c969394112"
+      },
+      {
+        "index": 1,
+        "group": "30934fe294e98971"
+      }
+    ],
+    "peaks--boghroudagh": [
+      {
+        "index": 0,
+        "group": "b95389c969394112"
+      },
+      {
+        "index": 1,
+        "group": "30934fe294e98971"
+      }
+    ],
+    "peaks--bozghush": [
+      {
+        "index": 0,
+        "group": "b95389c969394112"
+      },
+      {
+        "index": 1,
+        "group": "30934fe294e98971"
+      }
+    ],
+    "peaks--chalchali": [
+      {
+        "index": 0,
+        "group": "b95389c969394112"
+      },
+      {
+        "index": 1,
+        "group": "30934fe294e98971"
+      }
+    ],
+    "peaks--chelcheragh": [
+      {
+        "index": 0,
+        "group": "b95389c969394112"
+      },
+      {
+        "index": 1,
+        "group": "30934fe294e98971"
+      }
+    ],
+    "peaks--cheshme-shahi": [
+      {
+        "index": 0,
+        "group": "b95389c969394112"
+      },
+      {
+        "index": 1,
+        "group": "30934fe294e98971"
+      }
+    ],
+    "peaks--dalab": [
+      {
+        "index": 0,
+        "group": "b95389c969394112"
+      },
+      {
+        "index": 1,
+        "group": "30934fe294e98971"
+      }
+    ],
+    "peaks--damavand": [
+      {
+        "index": 0,
+        "group": "b95389c969394112"
+      },
+      {
+        "index": 1,
+        "group": "30934fe294e98971"
+      }
+    ],
+    "peaks--darfak": [
+      {
+        "index": 0,
+        "group": "b95389c969394112"
+      },
+      {
+        "index": 1,
+        "group": "30934fe294e98971"
+      }
+    ],
+    "peaks--dena-south": [
+      {
+        "index": 0,
+        "group": "b95389c969394112"
+      },
+      {
+        "index": 1,
+        "group": "30934fe294e98971"
+      }
+    ],
+    "peaks--dena": [
+      {
+        "index": 0,
+        "group": "b95389c969394112"
+      },
+      {
+        "index": 1,
+        "group": "30934fe294e98971"
+      }
+    ],
+    "peaks--dobarar": [
+      {
+        "index": 0,
+        "group": "b95389c969394112"
+      },
+      {
+        "index": 1,
+        "group": "30934fe294e98971"
+      }
+    ],
+    "peaks--eshterankoh": [
+      {
+        "index": 0,
+        "group": "b95389c969394112"
+      },
+      {
+        "index": 1,
+        "group": "30934fe294e98971"
+      }
+    ],
+    "peaks--espidkamar": [
+      {
+        "index": 0,
+        "group": "b95389c969394112"
+      },
+      {
+        "index": 1,
+        "group": "30934fe294e98971"
+      }
+    ],
+    "peaks--espinas": [
+      {
+        "index": 0,
+        "group": "b95389c969394112"
+      },
+      {
+        "index": 1,
+        "group": "30934fe294e98971"
+      }
+    ],
+    "peaks--gelak": [
+      {
+        "index": 0,
+        "group": "b95389c969394112"
+      },
+      {
+        "index": 1,
+        "group": "30934fe294e98971"
+      }
+    ],
+    "peaks--gelidagh": [
+      {
+        "index": 0,
+        "group": "b95389c969394112"
+      },
+      {
+        "index": 1,
+        "group": "30934fe294e98971"
+      }
+    ],
+    "peaks--giroft-heights": [
+      {
+        "index": 0,
+        "group": "b95389c969394112"
+      },
+      {
+        "index": 1,
+        "group": "30934fe294e98971"
+      }
+    ],
+    "peaks--hezar": [
+      {
+        "index": 0,
+        "group": "b95389c969394112"
+      },
+      {
+        "index": 1,
+        "group": "30934fe294e98971"
+      }
+    ],
+    "peaks--jahanama": [
+      {
+        "index": 0,
+        "group": "b95389c969394112"
+      },
+      {
+        "index": 1,
+        "group": "30934fe294e98971"
+      }
+    ],
+    "peaks--janeston": [
+      {
+        "index": 0,
+        "group": "b95389c969394112"
+      },
+      {
+        "index": 1,
+        "group": "30934fe294e98971"
+      }
+    ],
+    "peaks--joupar": [
+      {
+        "index": 0,
+        "group": "b95389c969394112"
+      },
+      {
+        "index": 1,
+        "group": "30934fe294e98971"
+      }
+    ],
+    "peaks--kahar": [
+      {
+        "index": 0,
+        "group": "b95389c969394112"
+      },
+      {
+        "index": 1,
+        "group": "30934fe294e98971"
+      }
+    ],
+    "peaks--karkas": [
+      {
+        "index": 0,
+        "group": "b95389c969394112"
+      },
+      {
+        "index": 1,
+        "group": "30934fe294e98971"
+      }
+    ],
+    "peaks--kebirkuh": [
+      {
+        "index": 0,
+        "group": "b95389c969394112"
+      },
+      {
+        "index": 1,
+        "group": "30934fe294e98971"
+      }
+    ],
+    "peaks--khaleno": [
+      {
+        "index": 0,
+        "group": "b95389c969394112"
+      },
+      {
+        "index": 1,
+        "group": "30934fe294e98971"
+      }
+    ],
+    "peaks--kharsan": [
+      {
+        "index": 0,
+        "group": "b95389c969394112"
+      },
+      {
+        "index": 1,
+        "group": "30934fe294e98971"
+      }
+    ],
+    "peaks--khashchal": [
+      {
+        "index": 0,
+        "group": "b95389c969394112"
+      },
+      {
+        "index": 1,
+        "group": "30934fe294e98971"
+      }
+    ],
+    "peaks--khoshyeilagh": [
+      {
+        "index": 0,
+        "group": "b95389c969394112"
+      },
+      {
+        "index": 1,
+        "group": "30934fe294e98971"
+      }
+    ],
+    "peaks--kolakchal": [
+      {
+        "index": 0,
+        "group": "b95389c969394112"
+      },
+      {
+        "index": 1,
+        "group": "30934fe294e98971"
+      }
+    ],
+    "peaks--kolonbastak": [
+      {
+        "index": 0,
+        "group": "b95389c969394112"
+      },
+      {
+        "index": 1,
+        "group": "30934fe294e98971"
+      }
+    ],
+    "peaks--lalehzar": [
+      {
+        "index": 0,
+        "group": "b95389c969394112"
+      },
+      {
+        "index": 1,
+        "group": "30934fe294e98971"
+      }
+    ],
+    "peaks--louvarak": [
+      {
+        "index": 0,
+        "group": "b95389c969394112"
+      },
+      {
+        "index": 1,
+        "group": "30934fe294e98971"
+      }
+    ],
+    "peaks--mehrchal": [
+      {
+        "index": 0,
+        "group": "b95389c969394112"
+      },
+      {
+        "index": 1,
+        "group": "30934fe294e98971"
+      }
+    ],
+    "peaks--mishodagh": [
+      {
+        "index": 0,
+        "group": "b95389c969394112"
+      },
+      {
+        "index": 1,
+        "group": "30934fe294e98971"
+      }
+    ],
+    "peaks--naz": [
+      {
+        "index": 0,
+        "group": "b95389c969394112"
+      },
+      {
+        "index": 1,
+        "group": "30934fe294e98971"
+      }
+    ],
+    "peaks--nizva": [
+      {
+        "index": 0,
+        "group": "b95389c969394112"
+      },
+      {
+        "index": 1,
+        "group": "30934fe294e98971"
+      }
+    ],
+    "peaks--pahnehhassar": [
+      {
+        "index": 0,
+        "group": "b95389c969394112"
+      },
+      {
+        "index": 1,
+        "group": "30934fe294e98971"
+      }
+    ],
+    "peaks--palangchal": [
+      {
+        "index": 0,
+        "group": "b95389c969394112"
+      },
+      {
+        "index": 1,
+        "group": "30934fe294e98971"
+      }
+    ],
+    "peaks--palungarden": [
+      {
+        "index": 0,
+        "group": "b95389c969394112"
+      },
+      {
+        "index": 1,
+        "group": "30934fe294e98971"
+      }
+    ],
+    "peaks--paraw": [
+      {
+        "index": 0,
+        "group": "b95389c969394112"
+      },
+      {
+        "index": 1,
+        "group": "30934fe294e98971"
+      }
+    ],
+    "peaks--pirgardkooh": [
+      {
+        "index": 0,
+        "group": "b95389c969394112"
+      },
+      {
+        "index": 1,
+        "group": "30934fe294e98971"
+      }
+    ],
+    "peaks--pirzan-kolum": [
+      {
+        "index": 0,
+        "group": "b95389c969394112"
+      },
+      {
+        "index": 1,
+        "group": "30934fe294e98971"
+      }
+    ],
+    "peaks--poolvar": [
+      {
+        "index": 0,
+        "group": "b95389c969394112"
+      },
+      {
+        "index": 1,
+        "group": "30934fe294e98971"
+      }
+    ],
+    "peaks--qalat": [
+      {
+        "index": 0,
+        "group": "b95389c969394112"
+      },
+      {
+        "index": 1,
+        "group": "30934fe294e98971"
+      }
+    ],
+    "peaks--qoshadagh": [
+      {
+        "index": 0,
+        "group": "b95389c969394112"
+      },
+      {
+        "index": 1,
+        "group": "30934fe294e98971"
+      }
+    ],
+    "peaks--rizan": [
+      {
+        "index": 0,
+        "group": "b95389c969394112"
+      },
+      {
+        "index": 1,
+        "group": "30934fe294e98971"
+      }
+    ],
+    "peaks--sabalan": [
+      {
+        "index": 0,
+        "group": "b95389c969394112"
+      },
+      {
+        "index": 1,
+        "group": "30934fe294e98971"
+      }
+    ],
+    "peaks--safinkooh": [
+      {
+        "index": 0,
+        "group": "b95389c969394112"
+      },
+      {
+        "index": 1,
+        "group": "30934fe294e98971"
+      }
+    ],
+    "peaks--sahand": [
+      {
+        "index": 0,
+        "group": "b95389c969394112"
+      },
+      {
+        "index": 1,
+        "group": "30934fe294e98971"
+      }
+    ],
+    "peaks--sakhvid": [
+      {
+        "index": 0,
+        "group": "b95389c969394112"
+      },
+      {
+        "index": 1,
+        "group": "30934fe294e98971"
+      }
+    ],
+    "peaks--samamos": [
+      {
+        "index": 0,
+        "group": "b95389c969394112"
+      },
+      {
+        "index": 1,
+        "group": "30934fe294e98971"
+      }
+    ],
+    "peaks--sarchal": [
+      {
+        "index": 0,
+        "group": "b95389c969394112"
+      },
+      {
+        "index": 1,
+        "group": "30934fe294e98971"
+      }
+    ],
+    "peaks--sarlet": [
+      {
+        "index": 0,
+        "group": "b95389c969394112"
+      },
+      {
+        "index": 1,
+        "group": "30934fe294e98971"
+      }
+    ],
+    "peaks--shahmoallem": [
+      {
+        "index": 0,
+        "group": "b95389c969394112"
+      },
+      {
+        "index": 1,
+        "group": "30934fe294e98971"
+      }
+    ],
+    "peaks--shaho": [
+      {
+        "index": 0,
+        "group": "b95389c969394112"
+      },
+      {
+        "index": 1,
+        "group": "30934fe294e98971"
+      }
+    ],
+    "peaks--shahvar": [
+      {
+        "index": 0,
+        "group": "b95389c969394112"
+      },
+      {
+        "index": 1,
+        "group": "30934fe294e98971"
+      }
+    ],
+    "peaks--shirkoh": [
+      {
+        "index": 0,
+        "group": "b95389c969394112"
+      },
+      {
+        "index": 1,
+        "group": "30934fe294e98971"
+      }
+    ],
+    "peaks--siah-sang": [
+      {
+        "index": 0,
+        "group": "b95389c969394112"
+      },
+      {
+        "index": 1,
+        "group": "30934fe294e98971"
+      }
+    ],
+    "peaks--sialan": [
+      {
+        "index": 0,
+        "group": "b95389c969394112"
+      },
+      {
+        "index": 1,
+        "group": "30934fe294e98971"
+      }
+    ],
+    "peaks--soutak": [
+      {
+        "index": 0,
+        "group": "b95389c969394112"
+      },
+      {
+        "index": 1,
+        "group": "30934fe294e98971"
+      }
+    ],
+    "peaks--taftan": [
+      {
+        "index": 0,
+        "group": "b95389c969394112"
+      },
+      {
+        "index": 1,
+        "group": "30934fe294e98971"
+      }
+    ],
+    "peaks--takht-soleiman": [
+      {
+        "index": 0,
+        "group": "b95389c969394112"
+      },
+      {
+        "index": 1,
+        "group": "30934fe294e98971"
+      }
+    ],
+    "peaks--tochal": [
+      {
+        "index": 0,
+        "group": "b95389c969394112"
+      },
+      {
+        "index": 1,
+        "group": "30934fe294e98971"
+      }
+    ],
+    "peaks--varjin": [
+      {
+        "index": 0,
+        "group": "b95389c969394112"
+      },
+      {
+        "index": 1,
+        "group": "30934fe294e98971"
+      }
+    ],
+    "peaks--yakhchal": [
+      {
+        "index": 0,
+        "group": "b95389c969394112"
+      },
+      {
+        "index": 1,
+        "group": "30934fe294e98971"
+      }
+    ],
+    "peaks--zardkooh": [
+      {
+        "index": 0,
+        "group": "b95389c969394112"
+      },
+      {
+        "index": 1,
+        "group": "30934fe294e98971"
+      }
+    ]
+  },
+  "menu": {
+    "items": [
+      {
+        "id": "item-0",
+        "label": "صفحه اصلی",
+        "href": "index.html",
+        "depth": 0
+      },
+      {
+        "id": "item-1",
+        "label": "رشته‌کوه‌های ایران",
+        "href": "index.html#peaks",
+        "depth": 0
+      },
+      {
+        "id": "item-2",
+        "label": "البرز ◂",
+        "href": "index.html#",
+        "depth": 1
+      },
+      {
+        "id": "item-3",
+        "label": "البرز غربی",
+        "href": "alborz-gharbi.html",
+        "depth": 2
+      },
+      {
+        "id": "item-4",
+        "label": "البرز مرکزی",
+        "href": "alborz-markazi.html",
+        "depth": 2
+      },
+      {
+        "id": "item-5",
+        "label": "البرز شرقی",
+        "href": "alborz-shargi.html",
+        "depth": 2
+      },
+      {
+        "id": "item-6",
+        "label": "زاگرس ◂",
+        "href": "index.html#",
+        "depth": 1
+      },
+      {
+        "id": "item-7",
+        "label": "زاگرس شمالی",
+        "href": "zagros-shomal.html",
+        "depth": 2
+      },
+      {
+        "id": "item-8",
+        "label": "زاگرس مرکزی",
+        "href": "zagros-markazi.html",
+        "depth": 2
+      },
+      {
+        "id": "item-9",
+        "label": "زاگرس جنوبی",
+        "href": "zagros-jonoob.html",
+        "depth": 2
+      },
+      {
+        "id": "item-10",
+        "label": "کوه‌های مرکزی ایران",
+        "href": "koohaye-markazi.html",
+        "depth": 1
+      },
+      {
+        "id": "item-11",
+        "label": "کوه‌های آتشفشانی و منفرد",
+        "href": "koohaye-atashfeshani.html",
+        "depth": 1
+      },
+      {
+        "id": "item-12",
+        "label": "پناهگاه‌ها",
+        "href": "panahgah.html",
+        "depth": 0
+      },
+      {
+        "id": "item-13",
+        "label": "صخره‌نوردی",
+        "href": "sakhre-nvardi.html",
+        "depth": 0
+      },
+      {
+        "id": "item-14",
+        "label": "آبشار و رودخانه",
+        "href": "abshar-rudkhane.html",
+        "depth": 0
+      },
+      {
+        "id": "item-15",
+        "label": "وبلاگ",
+        "href": "blog.html",
+        "depth": 0
+      },
+      {
+        "id": "item-16",
+        "label": "مقالات",
+        "href": "blog.html",
+        "depth": 1
+      },
+      {
+        "id": "item-17",
+        "label": "راهنمای صعود",
+        "href": "blog-guides.html",
+        "depth": 1
+      },
+      {
+        "id": "item-18",
+        "label": "دستیار",
+        "href": "assistant.html",
+        "depth": 0
+      },
+      {
+        "id": "item-19",
+        "label": "درباره من",
+        "href": "about.html",
+        "depth": 0
+      }
+    ]
+  }
+}
