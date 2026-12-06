@@ -109,31 +109,33 @@ document.querySelectorAll('.has-dropdown-sub > a').forEach(link => {
 // =============================================
 //  Counter Animation
 // =============================================
-function animateCounter(counter) {
-    const target = +counter.getAttribute('data-target');
-    const suffix = counter.getAttribute('data-suffix') || '';
-    const duration = 1800;
+const heroStatToken = {};
+function setHeroStat(key, n) {
+    const el = document.querySelector('.hero-stat[data-stat="' + key + '"]');
+    if (!el) return;
+    n = Number(n) || 0;
+    const token = (heroStatToken[key] || 0) + 1;
+    heroStatToken[key] = token;
+    if (el.dataset.counted === '1') {
+        el.textContent = locNum(n);
+        return;
+    }
+    const duration = 900;
     const start = performance.now();
-
     const update = (now) => {
-        const elapsed = now - start;
-        const progress = Math.min(elapsed / duration, 1);
-        // easeOutQuart
+        if (heroStatToken[key] !== token) return;
+        const progress = Math.min((now - start) / duration, 1);
         const eased = 1 - Math.pow(1 - progress, 4);
-        counter.innerText = Math.floor(eased * target) + suffix;
+        el.textContent = locNum(Math.round(eased * n));
         if (progress < 1) requestAnimationFrame(update);
-        else counter.innerText = target + suffix;
+        else {
+            el.textContent = locNum(n);
+            el.dataset.counted = '1';
+        }
     };
-
-    counter.innerText = '0' + suffix;
+    el.textContent = locNum(0);
     requestAnimationFrame(update);
 }
-
-// کانتر از همون ابتدا شروع می‌کنه چون hero-map اول صفحه‌ست
-window.addEventListener('load', () => {
-    document.querySelectorAll('.hero-map-content .stat-number[data-target]')
-        .forEach(c => animateCounter(c));
-});
 
 // =============================================
 //  ۱۰ قله برتر ایران
@@ -729,6 +731,7 @@ Promise.all([
             });
             document.getElementById('mountain-count').textContent =
                 tr('map.mountainCount', '{n} کوه نمایش داده می‌شود').replace('{n}', locNum(list.length));
+            setHeroStat('mountains', list.length);
         }
 
         mapMountainRender = renderMountains;
@@ -850,6 +853,7 @@ fetch('js/shelters.json')
             });
             document.getElementById('shelter-count').textContent =
                 tr('map.shelterCount', '{n} پناهگاه نمایش داده می‌شود').replace('{n}', locNum(list.length));
+            setHeroStat('shelters', list.length);
         }
 
         function applyShelterFilter(skipSync) {
@@ -967,6 +971,7 @@ fetch('data/climbing-spots.json')
             });
             document.getElementById('climbing-count').textContent =
                 tr('map.climbingCount', '{n} دیواره نمایش داده می‌شود').replace('{n}', locNum(list.length));
+            setHeroStat('climbing', list.length);
         }
 
         mapClimbingRender = renderClimbing;
@@ -1112,6 +1117,7 @@ fetch('data/water-features.json')
             });
             document.getElementById('water-count').textContent =
                 tr('map.waterCount', '{n} مورد نمایش داده می‌شود').replace('{n}', locNum(list.length));
+            setHeroStat('water', list.length);
         }
 
         mapWaterRender = renderWater;
