@@ -542,6 +542,14 @@ function layoutMapPanels() {
     sideRight(shelterPanel);
     sideLeft(climbingPanel);
     sideLeft(waterPanel);
+    var gap = 16;
+    if (climbingPanel && waterPanel && climbingPanel.offsetHeight) {
+        var leftGap = waterPanel.offsetTop - (climbingPanel.offsetTop + climbingPanel.offsetHeight);
+        if (leftGap > 4) gap = leftGap;
+    }
+    if (mountainPanel && shelterPanel && mountainPanel.offsetHeight) {
+        shelterPanel.style.top = (mountainPanel.offsetTop + mountainPanel.offsetHeight + gap) + 'px';
+    }
 }
 
 function clearMountainMarkers() {

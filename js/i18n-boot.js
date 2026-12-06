@@ -43,7 +43,7 @@
 
     loadCss(base + 'css/i18n.css');
 
-    loadJs(base + 'js/i18n.js', function () {
+    loadJs(base + 'js/i18n.js?v=5', function () {
         loadJs(base + 'js/content-en.js', function () {
             loadJs(base + 'js/site-config.js', function () {
             loadJs(base + 'js/footer-snippet.js', function () {

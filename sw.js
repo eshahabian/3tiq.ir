@@ -1,4 +1,4 @@
-var CACHE = '3tiq-admin-v3';
+var CACHE = '3tiq-admin-v4';
 var PRECACHE = [
   '/css/style.css',
   '/css/site-enhancements.css',

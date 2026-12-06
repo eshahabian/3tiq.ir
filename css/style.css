@@ -367,7 +367,7 @@ body.dark-mode .moon-icon { display: block; }
    ============================================= */
 .hero-map {
     position: relative;
-    height: calc(100dvh - 6rem);
+    height: calc(100dvh - 4.5rem - env(safe-area-inset-bottom, 0px));
     min-height: 560px;
     overflow: hidden;
 }
@@ -432,7 +432,7 @@ body.dark-mode .moon-icon { display: block; }
 }
 
 .hero-map .map-search-panel--mountains { top: 110px; right: 10px; left: auto; }
-.hero-map .map-search-panel--shelters { top: 300px; right: 10px; left: auto; }
+.hero-map .map-search-panel--shelters { top: 328px; right: 10px; left: auto; }
 .hero-map .map-search-panel--climbing { top: 110px; left: 10px; right: auto; }
 .hero-map .map-search-panel--water { top: 280px; left: 10px; right: auto; }
 
@@ -1723,7 +1723,7 @@ body.dark-mode .light-bg {
     }
 
     .hero-map {
-        height: calc(100dvh - 4rem);
+        height: calc(100dvh - 4.5rem - env(safe-area-inset-bottom, 0px));
         min-height: 460px;
         width: 100%;
         max-width: 100vw;
